@@ -1165,7 +1165,7 @@ def build_free_public_summary(change_rows: list[dict], today_str: str) -> list[s
         "",
         summary_sentence,
         "",
-        "無料公開パートでは、その日に動きがあった市町名と件数のみをお伝えしています。具体的な物件ページURLや旧価格から新価格への値下げ幅、募集終了までの経過日数、そして公開の場では書きにくい「地元民の本音メモ」は、この下のメンバーシップ限定パートにまとめました。",
+        "無料公開パートでは、その日に動きがあった市町名と件数のみをお伝えしています。具体的な物件ページURLや旧価格から新価格への値下げ幅、募集終了までの経過日数、そして各地区の「暮らしの距離感（Google Maps調べ）」と「パトロール隊の現実チェック」は、この下のメンバーシップ限定パートにまとめました。",
         "",
         "まずは愛媛県全体の空き家相場やエリアごとの募集件数を俯瞰したいという方は、毎日自動更新しているこちらの無料Webマップからご覧ください。",
         "",
@@ -1183,9 +1183,16 @@ def _human_feature_summary(feat: str) -> str:
 
 def build_membership_section(change_rows: list[dict]) -> list[str]:
     """
-    メンバーシップ限定パート：新着・値下げ・募集終了の全件詳細と【地元民の本音メモ】、会員特典案内を出力。
-    パイプ記号や擬似テーブルは一切使用せず、note標準の ## / ### 見出しと箇条書きリストで雑誌記事のように構成する。
+    メンバーシップ限定パート：新着・値下げ・募集終了の全件詳細と、
+    Google Maps周辺生活インフラ・自社DB相場比較・パトロール隊の現実チェックを自動出力する。
     """
+    from area_infra_enricher import AreaInfraEnricher
+    from property_reality_checker import (
+        MarketComparator,
+        PropertyRealityChecker,
+        render_property_card,
+    )
+
     lines = [
         "---",
         "",
@@ -1195,9 +1202,15 @@ def build_membership_section(change_rows: list[dict]) -> list[str]:
         "",
         "いつもメンバーシップで応援していただき、本当にありがとうございます。",
         "",
-        "ここからは、今朝の巡回で検知した「新着物件」「値下げ・価格改定物件」「募集終了（成約・取下げ）物件」の全件データと、地元目線のチェックポイントをお届けします。",
+        "ここからは、今朝の巡回で検知した「新着物件」「値下げ・価格改定物件」「募集終了（成約・取下げ）物件」の全件データと、各地区の生活インフラ距離・公式情報の行間チェックをお届けします。",
+        "",
+        "> **本日のパトロール隊ひとこと（任意・空欄でもそのまま公開可）**",
         "",
     ]
+
+    comparator = MarketComparator(DB_PATH)
+    infra_enricher = AreaInfraEnricher()
+    reality_checker = PropertyRealityChecker()
 
     sections = [
         ("新着", "## 1. 本日の新着物件", "新しく空き家バンクに登録された物件です。状態の良い家や駐車場付きの物件は早めに問い合わせが入る傾向があります。"),
@@ -1222,59 +1235,16 @@ def build_membership_section(change_rows: list[dict]) -> list[str]:
         lines.append("")
 
         for c in subset:
-            muni = c["自治体名"]
-            region = get_region(muni)
-            pid = c["物件ID"] or "番号なし"
-            area = (c["地区名"] or f"{muni}内").replace("|", "／").replace("｜", "・")
-            layout = (c["間取り"] or "公式ページ参照").replace("|", "／").replace("｜", "・")
-            feat_note = _human_feature_summary(c.get("特記事項", ""))
-            url = c["詳細URL"]
+            lines.extend(
+                render_property_card(
+                    change_row=c,
+                    comparator=comparator,
+                    infra_enricher=infra_enricher,
+                    reality_checker=reality_checker,
+                )
+            )
 
-            if c["変動種別"] == "新着":
-                new_p = (c["新価格"] or "価格要相談").replace("|", "／").replace("｜", "・")
-                lines.extend([
-                    f"### 【{muni}・{area}】物件番号 {pid}（新着・{new_p}）",
-                    "",
-                    f"- **エリア**：{muni}（{region}エリア） {area}",
-                    f"- **募集価格**：**{new_p}**（初回確認日：{c['初回取得日']}）",
-                    f"- **間取り**：{layout}",
-                    f"- **物件のポイント**：{feat_note}",
-                    f"- **公式ページ**：[自治体空き家バンクの詳細ページを見る]({url})",
-                    "",
-                    "> 【地元民の本音メモ（追記欄）】道幅・周辺環境・割安度：",
-                    "",
-                ])
-            elif c["変動種別"] in ("値下げ", "価格改定"):
-                old_p = (c["旧価格"] or "-").replace("|", "／").replace("｜", "・")
-                new_p = (c["新価格"] or "-").replace("|", "／").replace("｜", "・")
-                diff_p = (c["価格差"] or "価格改定").replace("|", "／").replace("｜", "・")
-                lines.extend([
-                    f"### 【{muni}・{area}】物件番号 {pid}（{old_p} → {new_p}）",
-                    "",
-                    f"- **エリア**：{muni}（{region}エリア） {area}",
-                    f"- **価格の推移**：{old_p} から **{new_p}** へ改定（変動幅：**{diff_p}**）",
-                    f"- **掲載期間**：初回取得日 {c['初回取得日']}（掲載から {c['経過日数']} 経過）",
-                    f"- **間取り**：{layout}",
-                    f"- **物件のポイント**：{feat_note}",
-                    f"- **公式ページ**：[自治体空き家バンクの詳細ページを見る]({url})",
-                    "",
-                    "> 【地元民の本音メモ（追記欄）】道幅・周辺環境・割安度：",
-                    "",
-                ])
-            else:
-                old_p = (c["旧価格"] or "価格記録なし").replace("|", "／").replace("｜", "・")
-                lines.extend([
-                    f"### 【{muni}・{area}】物件番号 {pid}（募集終了・掲載 {c['経過日数']}）",
-                    "",
-                    f"- **エリア**：{muni}（{region}エリア） {area}",
-                    f"- **最終確認価格**：{old_p}",
-                    f"- **成約・終了までの日数**：初回取得日 {c['初回取得日']} から **{c['経過日数']}** で募集終了を確認",
-                    f"- **間取り・特徴**：{layout}（{feat_note}）",
-                    f"- **参考URL**：[掲載されていた公式ページを確認する]({url})",
-                    "",
-                    "> 【地元民の本音メモ（追記欄）】道幅・周辺環境・割安度：",
-                    "",
-                ])
+    log(f"日次エンリッチ統計: Maps={infra_enricher.stats} / AI={reality_checker.stats}")
 
     lines.extend([
         "---",
