@@ -30,7 +30,12 @@ DB_PATH = BASE_DIR / "data" / "ehime_akiya_db.csv"
 AI_CACHE_PATH = BASE_DIR / "data" / "property_ai_cache.json"
 
 MAX_NEW_AI_CALLS_PER_RUN = 20
-GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+GEMINI_FALLBACK_MODELS = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+)
 SSL_CTX = ssl.create_default_context(cafile=certifi.where())
 
 TOYO = {"四国中央市", "新居浜市", "西条市", "今治市", "上島町"}
@@ -312,36 +317,39 @@ class PropertyRealityChecker:
         self.cache_path.write_text(json.dumps(self.cache, ensure_ascii=False, indent=2), encoding="utf-8")
 
     def _call_gemini(self, prompt: str) -> Optional[dict]:
-        url = (
-            f"https://generativelanguage.googleapis.com/v1beta/models/"
-            f"{GEMINI_MODEL}:generateContent?key={self.api_key}"
-        )
         payload = {
-            "contents": [{"parts": [{"text": prompt}]}],
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {
                 "temperature": 0.2,
-                "maxOutputTokens": 320,
+                "maxOutputTokens": 1024,
                 "responseMimeType": "application/json",
             },
         }
-        req = urllib.request.Request(
-            url,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
-        self.stats["gemini_calls"] += 1
-        try:
-            with urllib.request.urlopen(req, timeout=20, context=SSL_CTX) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            txt = data["candidates"][0]["content"]["parts"][0]["text"]
-            parsed = json.loads(txt)
-            caution = (parsed.get("caution") or "").strip()
-            best_for = (parsed.get("best_for") or "").strip()
-            if caution and best_for:
-                return {"caution": caution, "best_for": best_for, "source": GEMINI_MODEL}
-        except Exception:
-            return None
+        body_bytes = json.dumps(payload).encode("utf-8")
+        for model_name in GEMINI_FALLBACK_MODELS:
+            url = (
+                f"https://generativelanguage.googleapis.com/v1beta/models/"
+                f"{model_name}:generateContent?key={self.api_key}"
+            )
+            req = urllib.request.Request(
+                url,
+                data=body_bytes,
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            self.stats["gemini_calls"] += 1
+            try:
+                with urllib.request.urlopen(req, timeout=25, context=SSL_CTX) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                txt = data["candidates"][0]["content"]["parts"][0]["text"]
+                parsed = json.loads(txt)
+                caution = (parsed.get("caution") or "").strip()
+                best_for = (parsed.get("best_for") or "").strip()
+                if caution and best_for:
+                    return {"caution": caution, "best_for": best_for, "source": model_name}
+            except Exception as e:
+                self.stats["last_error"] = str(e)
+                continue
         return None
 
     def analyze(

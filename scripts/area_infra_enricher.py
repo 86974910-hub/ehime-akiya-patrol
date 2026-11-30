@@ -44,6 +44,11 @@ PLACE_CATEGORIES = [
     ("station", "最寄り駅", ["train_station"], [3000.0, 10000.0]),
 ]
 
+COMMON_EXCLUDE_KEYWORDS = ("駐車場", "駐輪場", "跡", "閉業", "ATM")
+CATEGORY_EXCLUDE_KEYWORDS = {
+    "primary_school": ("学童", "放課後", "児童クラブ", "PTA", "分校跡", "跡地", "閉校", "体育館", "プール"),
+}
+
 
 def load_env_file(env_path: Path = ENV_PATH) -> dict[str, str]:
     vals: dict[str, str] = {}
@@ -185,16 +190,26 @@ class AreaInfraEnricher:
         loc = res["results"][0]["geometry"]["location"]
         return float(loc["lat"]), float(loc["lng"])
 
-    def _search_nearby(self, lat: float, lng: float, included_types: list[str], radii: list[float]) -> Optional[dict]:
+    def _search_nearby(
+        self,
+        lat: float,
+        lng: float,
+        included_types: list[str],
+        radii: list[float],
+        cat_key: str = "",
+    ) -> Optional[dict]:
         url = "https://places.googleapis.com/v1/places:searchNearby"
         headers = {
             "X-Goog-Api-Key": self.api_key,
             "X-Goog-FieldMask": "places.displayName,places.location",
         }
+        excl_words = COMMON_EXCLUDE_KEYWORDS + CATEGORY_EXCLUDE_KEYWORDS.get(cat_key, ())
+        fallback_candidate = None
+
         for radius in radii:
             payload = {
                 "includedTypes": included_types,
-                "maxResultCount": 2,
+                "maxResultCount": 5,
                 "rankPreference": "DISTANCE",
                 "languageCode": "ja",
                 "locationRestriction": {
@@ -211,17 +226,22 @@ class AreaInfraEnricher:
                 self.stats["errors"] += 1
                 return None
             places = res.get("places") or []
-            if places:
-                p0 = places[0]
-                name = (p0.get("displayName") or {}).get("text") or ""
-                loc = p0.get("location") or {}
-                if name and "latitude" in loc and "longitude" in loc:
-                    return {
-                        "name": name,
-                        "lat": float(loc["latitude"]),
-                        "lng": float(loc["longitude"]),
-                    }
-        return None
+            for p_item in places:
+                name = (p_item.get("displayName") or {}).get("text") or ""
+                loc = p_item.get("location") or {}
+                if not (name and "latitude" in loc and "longitude" in loc):
+                    continue
+                cand = {
+                    "name": name,
+                    "lat": float(loc["latitude"]),
+                    "lng": float(loc["longitude"]),
+                }
+                if fallback_candidate is None:
+                    fallback_candidate = cand
+                if any(w in name for w in excl_words):
+                    continue
+                return cand
+        return fallback_candidate
 
     def _search_ic_fallback(self, lat: float, lng: float, muni: str) -> Optional[dict]:
         """半径10km以内に駅がない場合、最寄りの高速ICをPlaces searchTextで1回だけ補完検索する"""
@@ -358,7 +378,7 @@ class AreaInfraEnricher:
         lat, lng = coords
         facilities: dict[str, dict] = {}
         for cat_key, label, types, radii in PLACE_CATEGORIES:
-            place = self._search_nearby(lat, lng, types, radii)
+            place = self._search_nearby(lat, lng, types, radii, cat_key=cat_key)
             eff_label = label
             if not place and cat_key == "station":
                 place = self._search_ic_fallback(lat, lng, muni)
