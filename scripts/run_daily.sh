@@ -35,15 +35,18 @@ cd "${BASE_DIR}"
 
   DRAFT_JSON="$(echo "${PATROL_OUT}" | awk -F= '/^DRAFT_JSON=/{print $2}' | tail -n 1)"
   if [[ -n "${DRAFT_JSON}" && -f "${DRAFT_JSON}" ]]; then
-    echo "[$(date '+%Y-%m-%d %H:%M:%S')] ドラフト検知 -> note下書き保存を実行: ${DRAFT_JSON}"
-    if "${PYTHON}" "${BASE_DIR}/scripts/note_drafter.py" --draft-json "${DRAFT_JSON}"; then
-      echo "[$(date '+%Y-%m-%d %H:%M:%S')] note下書き保存完了 -> メール通知処理を実行"
-      "${PYTHON}" "${BASE_DIR}/scripts/notify.py"
+    echo "[$(date '+%Y-%m-%d %H:%M:%S')] ドラフト検知 -> note自動公開（単発有料200円・有料ライン自動設定）を実行: ${DRAFT_JSON}"
+    if PUB_OUT="$("${PYTHON}" "${BASE_DIR}/scripts/note_drafter.py" --draft-json "${DRAFT_JSON}" --publish --headless 2>&1)"; then
+      echo "${PUB_OUT}"
+      PUBLISHED_URL="$(echo "${PUB_OUT}" | awk -F= '/^PUBLISHED_URL=/{print $2}' | tail -n 1)"
+      echo "[$(date '+%Y-%m-%d %H:%M:%S')] note自動公開完了 (${PUBLISHED_URL:-URL未取得}) -> メール通知処理を実行"
+      "${PYTHON}" "${BASE_DIR}/scripts/notify.py" --published-url "${PUBLISHED_URL}"
     else
-      echo "[$(date '+%Y-%m-%d %H:%M:%S')] WARN: note下書き保存が失敗したためメール通知をスキップしました"
+      echo "${PUB_OUT:-}"
+      echo "[$(date '+%Y-%m-%d %H:%M:%S')] WARN: note自動公開が失敗しました（下書きは保存されている可能性があります）"
     fi
   else
-    echo "[$(date '+%Y-%m-%d %H:%M:%S')] 新着・価格改定なし。note下書き保存・メール通知をスキップします。"
+    echo "[$(date '+%Y-%m-%d %H:%M:%S')] 新着・価格改定なし。note自動公開・メール通知をスキップします。"
   fi
 
   echo "[$(date '+%Y-%m-%d %H:%M:%S')] 日次実行終了"

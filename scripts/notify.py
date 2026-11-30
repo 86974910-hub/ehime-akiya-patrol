@@ -50,7 +50,7 @@ def extract_sns_section(md_text: str) -> str:
     return md_text.strip()
 
 
-def build_email_content(target_date: str) -> tuple[str, str]:
+def build_email_content(target_date: str, published_url: str = "") -> tuple[str, str]:
     ymd = target_date.replace("-", "")
     md_path = DRAFTS_DIR / f"daily_{ymd}.md"
     json_path = DRAFTS_DIR / f"daily_{ymd}_note.json"
@@ -84,7 +84,16 @@ def build_email_content(target_date: str) -> tuple[str, str]:
         closed_cnt = sum(1 for r in today_changes if r.get("変動種別") == "募集終了")
 
     total = new_cnt + chg_cnt + closed_cnt
-    subject = f"【愛媛空き家パトロール】本日の変動 {total}件｜新着{new_cnt}・値下げ{chg_cnt}・終了{closed_cnt}（note下書き保存完了）"
+    if published_url:
+        subject = f"【note自動公開完了】愛媛空き家パトロール {total}件｜新着{new_cnt}・値下げ{chg_cnt}・終了{closed_cnt}（単発有料200円）"
+        note_section = f"""■ note記事の自動公開が完了しました（単発有料 200円・有料ライン自動設定済み）
+公開URL：{published_url}
+記事一覧：https://note.com/notes"""
+    else:
+        subject = f"【愛媛空き家パトロール】本日の変動 {total}件｜新着{new_cnt}・値下げ{chg_cnt}・終了{closed_cnt}（note下書き保存完了）"
+        note_section = """■ note記事の確認
+以下の記事一覧から最新の記事をご確認ください。
+https://note.com/notes"""
 
     simple_lines = []
     for i, r in enumerate(today_changes, 1):
@@ -110,9 +119,7 @@ def build_email_content(target_date: str) -> tuple[str, str]:
 ■ 検知物件の簡易リスト
 {simple_list_str}
 
-■ note記事の編集・公開
-以下の下書き一覧から該当記事を開き、「=== ここから先はメンバーシップ限定（月額1,280円） ===」の位置に有料/メンバーシップ限定ラインを設定して公開してください！（「暮らしの距離感」と「現実チェック」まで自動生成済みのため、手書き追記なしでそのまま公開できます）
-https://note.com/notes
+{note_section}
 
 ============================================================
 ■ スマホからそのままコピペできる X・Threads 投稿ドラフト全文
@@ -137,8 +144,9 @@ def send_gmail(smtp_user: str, app_password: str, to_addrs: list[str], subject: 
 
 
 def main():
-    ap = argparse.ArgumentParser(description="差分検知・note下書き保存完了時のメール通知")
+    ap = argparse.ArgumentParser(description="差分検知・note自動公開完了時のメール通知")
     ap.add_argument("--date", type=str, default=date.today().isoformat(), help="対象日付 YYYY-MM-DD")
+    ap.add_argument("--published-url", type=str, default="", help="自動公開完了時のnote公開URL")
     ap.add_argument("--dry-run", action="store_true", help="送信せず内容のみ表示")
     args = ap.parse_args()
 
@@ -152,7 +160,7 @@ def main():
         log("通知スキップ（.env の SMTP_USER / SMTP_APP_PASSWORD / NOTIFY_TO_EMAIL が未設定です）")
         return
 
-    subject, body = build_email_content(args.date)
+    subject, body = build_email_content(args.date, published_url=args.published_url)
     if args.dry_run:
         log(f"[DRY-RUN] Subject: {subject}")
         print(body[:1200])

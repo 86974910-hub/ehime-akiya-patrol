@@ -330,19 +330,372 @@ def verify_rich_dom_elements(page) -> dict:
     )
 
 
+def _first_visible(page, selectors: list[str], timeout: int = 3000):
+    for sel in selectors:
+        try:
+            loc = page.locator(sel).first
+            if loc.is_visible(timeout=timeout):
+                return loc, sel
+        except Exception:
+            continue
+    return None, None
+
+
+def load_publish_config() -> dict:
+    cfg_path = BASE_DIR / "config" / "note_publish_config.json"
+    default_cfg = {
+        "auto_publish": True,
+        "publish_mode": "paid_single",
+        "paid_price": 200,
+        "header_image": "assets/note/note_header.png",
+        "default_hashtags": ["空き家バンク", "古民家暮らし", "地方移住", "愛媛移住", "田舎暮らし"],
+        "max_hashtags": 5,
+        "paywall_marker": "ここから先は有料エリア（200円）です",
+    }
+    if cfg_path.exists():
+        try:
+            loaded = json.loads(cfg_path.read_text(encoding="utf-8"))
+            default_cfg.update(loaded)
+        except Exception:
+            pass
+    return default_cfg
+
+
+def extract_hashtags_and_clean_body(body: str, fallback_tags: list[str], max_tags: int = 5) -> tuple[str, list[str]]:
+    """本文末尾の #タグ 行を抽出して本文から除去し、公開画面のハッシュタグ欄用リストを返す"""
+    lines = body.splitlines()
+    tags = []
+    while lines and not lines[-1].strip():
+        lines.pop()
+    if lines and re.match(r"^(#[^\s#]+\s*)+$", lines[-1].strip()):
+        tag_line = lines.pop().strip()
+        tags = [t.lstrip("#") for t in re.findall(r"#([^\s#]+)", tag_line)]
+    cleaned = "\n".join(lines).strip()
+    final_tags = (tags or fallback_tags)[:max_tags]
+    return cleaned, final_tags
+
+
+def upload_header_image(page, image_path: Path) -> bool:
+    """noteエディタに見出し画像（アイキャッチ）をアップロード・適用する"""
+    if not image_path or not image_path.exists():
+        return False
+    log(f"見出し画像アップロード開始: {image_path.name}")
+    try:
+        btn, _ = _first_visible(
+            page,
+            [
+                "button:has(svg[aria-label*='画像'])",
+                "button.rounded-full:has(svg[aria-label*='画像'])",
+                "button[data-id='ButtonIcon']:has(svg[aria-label*='画像'])",
+                "button.rounded-full.h-10.w-10",
+            ],
+            timeout=2000,
+        )
+        if not btn:
+            log("WARN: 見出し画像追加ボタンが見つからないためスキップします")
+            return False
+
+        btn.click()
+        page.wait_for_timeout(700)
+
+        with page.expect_file_chooser(timeout=8000) as fc_info:
+            page.locator("text=画像をアップロード").first.click()
+        fc_info.value.set_files(str(image_path))
+        page.wait_for_timeout(1500)
+
+        save_btn, _ = _first_visible(
+            page,
+            [
+                ".ReactModalPortal button:has-text('保存')",
+                ".CropModal__overlay button:has-text('保存')",
+                "[role='dialog'] button:has-text('保存')",
+                "div[class*='Modal'] button:has-text('保存')",
+                "div[class*='modal'] button:has-text('保存')",
+                "button:has-text('この画像を使う')",
+            ],
+            timeout=10000,
+        )
+        if save_btn:
+            save_btn.click()
+            page.wait_for_timeout(2500)
+            log("見出し画像のセット完了")
+            return True
+    except Exception as e:
+        log(f"WARN: 見出し画像アップロード失敗（本文のみで続行）: {e}")
+    return False
+
+
+def publish_from_editor(
+    page,
+    *,
+    is_paid: bool,
+    paid_price: int,
+    hashtags: list[str],
+    dry_run_paywall: bool = False,
+) -> tuple[str | None, str]:
+    """
+    エディタ画面から「公開に進む」→ハッシュタグ→販売設定（200円）→有料エリア設定（有料ライン自動配置＆検証）
+    →「投稿する」までを実行する。
+    dry_run_paywall=True の場合は有料ライン検証スクリーンショットを撮って安全に停止する。
+    """
+    next_btn, sel = _first_visible(
+        page,
+        [
+            "button:has-text('公開に進む')",
+            "button:has-text('公開設定に進む')",
+            "//button[contains(., '公開') and contains(., '進む')]",
+        ],
+        timeout=4000,
+    )
+    if not next_btn:
+        return None, "「公開に進む」ボタンが見つかりません"
+    next_btn.click()
+    log(f"「公開に進む」をクリック ({sel})")
+    page.wait_for_timeout(3000)
+
+    if hashtags:
+        tag_input, _ = _first_visible(
+            page,
+            [
+                "input[placeholder='ハッシュタグを追加する']",
+                "input[placeholder*='ハッシュタグ']",
+                "input[placeholder*='タグ']",
+                "input[aria-label*='ハッシュタグ']",
+            ],
+            timeout=4000,
+        )
+        if tag_input:
+            for t in hashtags:
+                tag_input.click()
+                tag_input.fill(t)
+                page.keyboard.press("Enter")
+                page.wait_for_timeout(300)
+            log(f"ハッシュタグ入力完了: {hashtags}")
+
+    if is_paid:
+        paid_opt, _ = _first_visible(
+            page,
+            [
+                "label[for='paid']",
+                "input#paid",
+                "label:has(input#paid)",
+                "label:has-text('有料')",
+            ],
+            timeout=4000,
+        )
+        if not paid_opt:
+            return None, "販売設定の「有料」ラジオボタン(label[for='paid'])が見つかりません"
+        paid_opt.click()
+        page.wait_for_timeout(800)
+
+        price_input, _ = _first_visible(
+            page,
+            ["input#price", "input[placeholder='300']", "input[name*='price']"],
+            timeout=4000,
+        )
+        if not price_input:
+            return None, "販売価格入力欄(input#price)が見つかりません"
+
+        price_str = str(int(paid_price))
+        page.evaluate(
+            """(val) => {
+                const el = document.querySelector('input#price');
+                if (!el) return;
+                const nativeSetter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
+                nativeSetter.call(el, val);
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+                el.dispatchEvent(new Event('change', { bubbles: true }));
+                el.dispatchEvent(new Event('blur', { bubbles: true }));
+            }""",
+            price_str,
+        )
+        page.wait_for_timeout(400)
+        actual_price = re.sub(r"\D", "", price_input.input_value() or "")
+        if actual_price != price_str:
+            price_input.click()
+            page.keyboard.press("Meta+A")
+            page.keyboard.type(price_str)
+            page.keyboard.press("Tab")
+            page.wait_for_timeout(400)
+            actual_price = re.sub(r"\D", "", price_input.input_value() or "")
+        if actual_price != price_str:
+            return None, f"販売価格の入力反映を確認できません (期待:{price_str}, 実際:{actual_price})"
+        log(f"販売設定完了: 有料 / {price_str}円")
+
+        pw_btn, _ = _first_visible(page, ["button:has-text('有料エリア設定')"], timeout=4000)
+        if not pw_btn:
+            return None, "「有料エリア設定」ボタンが見つかりません"
+        pw_btn.click()
+        log("「有料エリア設定」画面へ遷移")
+        page.wait_for_timeout(2500)
+
+        line_res = page.evaluate(
+            """() => {
+                const container = document.querySelector('.ProseMirror.paywall-setting')
+                    || (document.querySelector('button.paywall-line')?.closest('.ProseMirror'));
+                if (!container) return { ok: false, reason: 'paywall-setting コンテナが見つかりません' };
+                const children = Array.from(container.children);
+                let bannerIdx = -1;
+                for (let i = 0; i < children.length; i++) {
+                    const t = (children[i].innerText || '').trim();
+                    if (t.includes('ここから先は有料エリア')) {
+                        bannerIdx = i;
+                        break;
+                    }
+                }
+                if (bannerIdx === -1) {
+                    return { ok: false, reason: '本文中に「ここから先は有料エリア」バナーが見つかりません' };
+                }
+                let headingIdx = -1;
+                for (let i = bannerIdx + 1; i < children.length; i++) {
+                    if (children[i].tagName === 'H2') {
+                        headingIdx = i;
+                        break;
+                    }
+                }
+                if (headingIdx === -1) {
+                    return { ok: false, reason: 'バナー以降に有料エリア冒頭のH2見出しが見つかりません' };
+                }
+                let closingIdx = bannerIdx;
+                for (let i = bannerIdx + 1; i < headingIdx; i++) {
+                    const t = (children[i].innerText || '').trim();
+                    if (t && t.startsWith('※')) closingIdx = i;
+                }
+                let targetBtn = null;
+                let targetBtnIdx = -1;
+                for (let j = headingIdx - 1; j > closingIdx; j--) {
+                    const b = children[j].querySelector('button');
+                    if (b && ((b.innerText || '').includes('ラインをこの場所に変更') || (b.innerText || '').includes('このラインより先を有料にする'))) {
+                        targetBtn = b;
+                        targetBtnIdx = j;
+                        break;
+                    }
+                }
+                if (!targetBtn) {
+                    return { ok: false, reason: `バナー末尾とH2見出しの間にライン変更ボタンがありません (${bannerIdx}/${closingIdx}/${headingIdx})` };
+                }
+                targetBtn.scrollIntoView({ block: 'center' });
+                if (!(targetBtn.innerText || '').includes('このラインより先を有料にする')) {
+                    targetBtn.click();
+                }
+                return { ok: true, bannerIdx, closingIdx, targetBtnIdx, headingIdx };
+            }"""
+        )
+        if not line_res or not line_res.get("ok"):
+            return None, f"有料ライン設定失敗: {(line_res or {}).get('reason')}"
+
+        page.wait_for_timeout(900)
+
+        verify_res = page.evaluate(
+            """() => {
+                const container = document.querySelector('.ProseMirror.paywall-setting')
+                    || (document.querySelector('button.paywall-line')?.closest('.ProseMirror'));
+                if (!container) return { ok: false };
+                const children = Array.from(container.children);
+                let bannerIdx = -1, headingIdx = -1, closingIdx = -1, activeLineIdx = -1;
+                for (let i = 0; i < children.length; i++) {
+                    const t = (children[i].innerText || '').trim();
+                    const btn = children[i].querySelector('button.paywall-line');
+                    if (t === 'このラインより先を有料にする' || btn) {
+                        activeLineIdx = i;
+                        if (btn) btn.scrollIntoView({ block: 'center' });
+                    }
+                    if (bannerIdx === -1 && t.includes('ここから先は有料エリア')) {
+                        bannerIdx = i;
+                    } else if (bannerIdx !== -1 && headingIdx === -1) {
+                        if (children[i].tagName === 'H2') headingIdx = i;
+                        else if (t && t.startsWith('※')) closingIdx = i;
+                    }
+                }
+                if (closingIdx === -1) closingIdx = bannerIdx;
+                const ok = bannerIdx !== -1 && headingIdx !== -1 && activeLineIdx !== -1
+                    && closingIdx < activeLineIdx && activeLineIdx < headingIdx;
+                return { ok, bannerIdx, closingIdx, activeLineIdx, headingIdx };
+            }"""
+        )
+        page.screenshot(path=str(LOGS_DIR / "paywall_line_verified.png"), full_page=False)
+        if not verify_res or not verify_res.get("ok"):
+            return None, f"有料ライン位置検証失敗: {verify_res}"
+        log(f"有料ライン設定・検証完了: {verify_res}")
+
+    else:
+        free_opt, _ = _first_visible(page, ["label[for='free']", "input#free", "label:has-text('無料')"], timeout=3000)
+        if free_opt:
+            free_opt.click()
+            page.wait_for_timeout(400)
+
+    if dry_run_paywall:
+        log("DRY-RUNモード: 有料ライン検証まで完了したため「投稿する」は押さずに終了します。")
+        return page.url, "dry_run_ok"
+
+    post_btn, psel = _first_visible(
+        page,
+        ["button:has-text('投稿する')", "button[data-testid='publish-button']"],
+        timeout=4000,
+    )
+    if not post_btn:
+        return None, "「投稿する」ボタンが見つかりません"
+    for _ in range(10):
+        if not post_btn.is_disabled():
+            break
+        page.wait_for_timeout(400)
+    if post_btn.is_disabled():
+        return None, "「投稿する」ボタンが無効のままです"
+
+    post_btn.click()
+    log(f"「投稿する」をクリック ({psel})。公開完了を待機中...")
+    page.wait_for_timeout(2500)
+
+    confirm, _ = _first_visible(
+        page,
+        [
+            "[role='dialog'] button:has-text('投稿する')",
+            "[role='dialog'] button:has-text('公開する')",
+            "[role='dialog'] button:has-text('OK')",
+        ],
+        timeout=1500,
+    )
+    if confirm:
+        confirm.click()
+        page.wait_for_timeout(2500)
+
+    pub_url = page.url
+    for _ in range(15):
+        cur = page.url
+        if "/n/n" in cur and "/edit" not in cur and "/publish" not in cur:
+            pub_url = cur
+            break
+        page.wait_for_timeout(1000)
+    page.screenshot(path=str(LOGS_DIR / "note_published_latest.png"), full_page=False)
+    log(f"note自動公開完了: {pub_url}")
+    return pub_url, "published"
+
+
 def save_note_draft(
     title: str,
     body: str,
     headless: bool = True,
     screenshot_name: str = "note_draft_latest.png",
+    publish: bool = False,
+    dry_run_paywall: bool = False,
+    paid_price: int | None = None,
+    header_image: str | None = None,
 ) -> str:
+    cfg = load_publish_config()
+    eff_price = int(paid_price if paid_price is not None else cfg.get("paid_price", 200))
+    is_paid = (cfg.get("publish_mode", "paid_single") == "paid_single") and eff_price > 0
+    clean_body, hashtags = extract_hashtags_and_clean_body(
+        body, cfg.get("default_hashtags", []), int(cfg.get("max_hashtags", 5))
+    )
+    img_rel = header_image or cfg.get("header_image") or ""
+    img_path = (BASE_DIR / img_rel) if img_rel and not Path(img_rel).is_absolute() else Path(img_rel) if img_rel else None
+
     PROFILE_DIR.mkdir(parents=True, exist_ok=True)
     LOGS_DIR.mkdir(parents=True, exist_ok=True)
 
-    # タイトルからもパイプ記号や不要な太字記号を除去
     clean_title = title.replace("**", "").replace("｜", " ― ").replace("|", " ― ").strip()
 
-    log(f"note下書き保存開始: 『{clean_title}』 (元文字数={len(body)}, profile={PROFILE_DIR})")
+    log(f"note処理開始: 『{clean_title}』 (publish={publish}, paid={is_paid}/{eff_price}円, profile={PROFILE_DIR})")
     with sync_playwright() as p:
         browser = p.chromium.launch_persistent_context(
             user_data_dir=str(PROFILE_DIR),
@@ -378,7 +731,9 @@ def save_note_draft(
 
             dismiss_interfering_dialogs(page)
 
-            # タイトル入力
+            if img_path and img_path.exists():
+                upload_header_image(page, img_path)
+
             title_filled = False
             for sel in (
                 "textarea[placeholder*='記事タイトル']",
@@ -400,7 +755,6 @@ def save_note_draft(
 
             time.sleep(0.5)
 
-            # 本文入力（リッチテキストHTMLペースト）
             body_el = None
             for sel in (".ProseMirror", "div[contenteditable='true']", "[role='textbox']"):
                 try:
@@ -414,7 +768,7 @@ def save_note_draft(
             if not body_el:
                 raise RuntimeError("note本文エディタ (.ProseMirror) が見つかりません。")
 
-            paste_rich_markdown_into_note(page, body)
+            paste_rich_markdown_into_note(page, clean_body)
             page.wait_for_timeout(1200)
 
             dom_stats = verify_rich_dom_elements(page)
@@ -424,7 +778,6 @@ def save_note_draft(
 
             dismiss_interfering_dialogs(page)
 
-            # 下書き保存ボタンのみクリック（公開ボタンは絶対に押さない）
             btn, sel = find_draft_save_button(page)
             if not btn:
                 page.screenshot(path=str(LOGS_DIR / "note_draft_error.png"), full_page=True)
@@ -443,22 +796,40 @@ def save_note_draft(
             time.sleep(4)
             draft_url = page.url
 
-            # スクリーンショット撮影時、記事冒頭の見出し・太字・リストが見える位置へスクロールして撮影
             page.evaluate("window.scrollTo(0, 180)")
             page.wait_for_timeout(500)
             shot_path = LOGS_DIR / screenshot_name
             page.screenshot(path=str(shot_path), full_page=False)
             log(f"note下書き保存完了: {draft_url} (screenshot: {shot_path})")
+
+            if publish or dry_run_paywall:
+                pub_url, status = publish_from_editor(
+                    page,
+                    is_paid=is_paid,
+                    paid_price=eff_price,
+                    hashtags=hashtags,
+                    dry_run_paywall=dry_run_paywall,
+                )
+                if not pub_url:
+                    raise RuntimeError(f"note自動公開に失敗（下書きは保存済み）: {status}")
+                if not dry_run_paywall:
+                    print(f"PUBLISHED_URL={pub_url}", flush=True)
+                return pub_url
+
             return draft_url
         finally:
             browser.close()
 
 
 def main():
-    ap = argparse.ArgumentParser(description="note下書き自動保存（公開はしない）")
+    ap = argparse.ArgumentParser(description="note下書き保存および単発有料(200円)・有料ライン自動設定による完全自動公開")
     ap.add_argument("--draft-file", "--draft-json", dest="draft_file", type=str, default=None, help="daily_*_note.json または .md のパス")
-    ap.add_argument("--headless", dest="headless", action="store_true", default=False, help="ヘッドレスで実行（macOS Keychain制限によりCookie復号不可の場合あり）")
-    ap.add_argument("--no-headless", dest="headless", action="store_false", help="通常のChromeウィンドウで実行（デフォルト・推奨）")
+    ap.add_argument("--headless", dest="headless", action="store_true", default=True, help="ヘッドレスで実行（デフォルト: True・launchd対応）")
+    ap.add_argument("--no-headless", dest="headless", action="store_false", help="通常のChromeウィンドウで実行")
+    ap.add_argument("--publish", action="store_true", default=False, help="下書き保存後に単発有料設定・有料ライン自動設定を行い完全自動公開する")
+    ap.add_argument("--dry-run-paywall", action="store_true", default=False, help="有料ライン自動設定・検証までテストし「投稿する」は押さずに停止する")
+    ap.add_argument("--price", type=int, default=None, help="単発有料価格（デフォルト: config/note_publish_config.json の 200円）")
+    ap.add_argument("--header-image", type=str, default=None, help="見出し画像パス")
     ap.add_argument("--screenshot-name", type=str, default="note_draft_latest.png", help="logs/配下に保存するスクリーンショット名")
     args = ap.parse_args()
 
@@ -480,7 +851,16 @@ def main():
     else:
         title, body = extract_title_and_body_from_md(fp.read_text(encoding="utf-8"))
 
-    save_note_draft(title, body, headless=args.headless, screenshot_name=args.screenshot_name)
+    save_note_draft(
+        title,
+        body,
+        headless=args.headless,
+        screenshot_name=args.screenshot_name,
+        publish=args.publish,
+        dry_run_paywall=args.dry_run_paywall,
+        paid_price=args.price,
+        header_image=args.header_image,
+    )
 
 
 if __name__ == "__main__":

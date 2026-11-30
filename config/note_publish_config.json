@@ -1,0 +1,15 @@
+{
+  "auto_publish": true,
+  "publish_mode": "paid_single",
+  "paid_price": 200,
+  "header_image": "assets/note/note_header.png",
+  "default_hashtags": [
+    "空き家バンク",
+    "古民家暮らし",
+    "地方移住",
+    "愛媛移住",
+    "田舎暮らし"
+  ],
+  "max_hashtags": 5,
+  "paywall_marker": "ここから先は有料エリア（200円）です"
+}
