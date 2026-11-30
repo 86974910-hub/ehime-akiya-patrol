@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 673,
+    "total_count": 676,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 602,
+    "sale_count": 605,
     "rent_count": 71,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,17 +11,17 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 17,
+    "recent_7days_count": 21,
     "recent_changes_7d": {
-      "new_count": 15,
-      "price_down_count": 2,
-      "closed_count": 8
+      "new_count": 18,
+      "price_down_count": 3,
+      "closed_count": 11
     },
-    "last_updated": "2026-11-30 05:16",
+    "last_updated": "2026-12-01 05:16",
     "region_counts": {
-      "東予": 368,
-      "中予": 68,
-      "南予": 237
+      "東予": 369,
+      "中予": 69,
+      "南予": 238
     }
   },
   "municipalities": [
@@ -116,8 +116,8 @@
     {
       "name": "上島町",
       "region": "東予",
-      "count": 161,
-      "sale_count": 143,
+      "count": 162,
+      "sale_count": 144,
       "rent_count": 18,
       "price_stats": {
         "min_man": 1.0,
@@ -125,14 +125,14 @@
         "median_man": 200.0
       },
       "tags": {
-        "under_100": 54,
+        "under_100": 55,
         "farm": 1,
-        "sea": 161,
+        "sea": 162,
         "parking": 0,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 0,
         "closed_count": 0
       },
@@ -158,6 +158,19 @@
       },
       "featured": [
         {
+          "id": "#241",
+          "status": "新着",
+          "district": "弓削島",
+          "kind": "売買",
+          "price": "50万円",
+          "layout": "4DK",
+          "built": "57年",
+          "land_area": "124.83㎡",
+          "bldg_area": "93.15㎡",
+          "notes": "木造瓦葺2階建",
+          "url": "https://kamijima-life.jp/residences/241/"
+        },
+        {
           "id": "#221",
           "status": "新着(初回ベースライン)",
           "district": "生名島",
@@ -182,19 +195,6 @@
           "bldg_area": "",
           "notes": "RC4階建 1F",
           "url": "https://kamijima-life.jp/residences/000/"
-        },
-        {
-          "id": "#199",
-          "status": "新着(初回ベースライン)",
-          "district": "弓削島",
-          "kind": "売買",
-          "price": "98万円",
-          "layout": "5DK",
-          "built": "33年",
-          "land_area": "138.70㎡",
-          "bldg_area": "111.40㎡",
-          "notes": "木造瓦葺2階建",
-          "url": "https://kamijima-life.jp/residences/199/"
         }
       ],
       "list_url": "https://kamijima-life.jp/residence/archive/",
@@ -398,7 +398,7 @@
       "recent_changes_7d": {
         "new_count": 2,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "四国中央市",
@@ -556,13 +556,13 @@
     {
       "name": "伊予市",
       "region": "中予",
-      "count": 7,
-      "sale_count": 7,
+      "count": 8,
+      "sale_count": 8,
       "rent_count": 0,
       "price_stats": {
         "min_man": 200.0,
         "max_man": 3490.0,
-        "median_man": 600.0
+        "median_man": 575.0
       },
       "tags": {
         "under_100": 0,
@@ -572,9 +572,9 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 2,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "伊予市",
@@ -597,6 +597,19 @@
         "official_url": "https://akisapo-iyo.com/"
       },
       "featured": [
+        {
+          "id": "第８７号",
+          "status": "新着",
+          "district": "中山町中山",
+          "kind": "売買",
+          "price": "３８４.３万円",
+          "layout": "",
+          "built": "昭和５２年",
+          "land_area": "３５２．０４㎡",
+          "bldg_area": "１６２．４５㎡",
+          "notes": "４台可 / 庭あり・倉庫あり / 都市計画区域外",
+          "url": "https://akisapo-iyo.com/akiya_bank/10047"
+        },
         {
           "id": "第８６号",
           "status": "新着",
@@ -622,19 +635,6 @@
           "bldg_area": "１１７．３２㎡",
           "notes": "４台可 / 庭あり・車庫あり・倉庫あり / 市街化調整区域",
           "url": "https://akisapo-iyo.com/akiya_bank/9998"
-        },
-        {
-          "id": "第８３号",
-          "status": "新着(初回ベースライン)",
-          "district": "下三谷",
-          "kind": "売買",
-          "price": "６００万円",
-          "layout": "",
-          "built": "昭和６１年（平成７年増築）",
-          "land_area": "９６．５６㎡",
-          "bldg_area": "１２１．０２㎡",
-          "notes": "１台可 / 車庫あり / 市街化調整区域",
-          "url": "https://akisapo-iyo.com/akiya_bank/9970"
         }
       ],
       "list_url": "https://akisapo-iyo.com/akiya_list",
@@ -1000,7 +1000,7 @@
       },
       "recent_changes_7d": {
         "new_count": 2,
-        "price_down_count": 1,
+        "price_down_count": 2,
         "closed_count": 0
       },
       "subsidy": {
@@ -1051,17 +1051,17 @@
           "url": "https://yawatahama-iju.com/akiya/21272/"
         },
         {
-          "id": "No.265",
-          "status": "値下げ(650 万円→600 万円)",
-          "district": "まち暮らし",
+          "id": "No.234",
+          "status": "値下げ(330 万円→300 万円)",
+          "district": "海暮らし",
           "kind": "売買",
-          "price": "600 万円",
-          "layout": "5DK",
-          "built": "1957年12月",
-          "land_area": "228.17㎡",
-          "bldg_area": "1階 76.03㎡ 2階 46.28㎡ 計122.31㎡",
-          "notes": "中古（多少の補修必要【入居者負担】） / あり（1台分） / 電気・プロパンガス・公営水道・公共下水道",
-          "url": "https://yawatahama-iju.com/akiya/19268/"
+          "price": "300 万円",
+          "layout": "",
+          "built": "",
+          "land_area": "94.52㎡",
+          "bldg_area": "",
+          "notes": "更地",
+          "url": "https://yawatahama-iju.com/akiya/17644/"
         }
       ],
       "list_url": "https://yawatahama-iju.com/akiya/",
@@ -1071,25 +1071,25 @@
     {
       "name": "大洲市",
       "region": "南予",
-      "count": 25,
-      "sale_count": 23,
+      "count": 26,
+      "sale_count": 24,
       "rent_count": 2,
       "price_stats": {
-        "min_man": 150.0,
+        "min_man": 100.0,
         "max_man": 3000.0,
         "median_man": 500.0
       },
       "tags": {
-        "under_100": 0,
-        "farm": 2,
+        "under_100": 1,
+        "farm": 3,
         "sea": 0,
         "parking": 0,
         "good_cond": 5
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 3,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 3
       },
       "subsidy": {
         "municipality": "大洲市",
@@ -1112,6 +1112,19 @@
         "official_url": "https://www.city.ozu.ehime.jp/akiyabank/"
       },
       "featured": [
+        {
+          "id": "1-1-229",
+          "status": "新着",
+          "district": "大洲地域  田口",
+          "kind": "売買",
+          "price": "100万円",
+          "layout": "",
+          "built": "昭和44年築",
+          "land_area": "495.42",
+          "bldg_area": "1階 73.29",
+          "notes": "修繕が必要 / 有 1台分 / 有 畑あり",
+          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-229.html"
+        },
         {
           "id": "2-1-043",
           "status": "新着",
@@ -1137,19 +1150,6 @@
           "bldg_area": "1階 37.52",
           "notes": "購入の場合は若干修繕が必要 / 有 軽2台分 / 無",
           "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-227.html"
-        },
-        {
-          "id": "1-1-222",
-          "status": "新着(初回ベースライン)",
-          "district": "大洲地域  阿蔵",
-          "kind": "売買",
-          "price": "1,480万円",
-          "layout": "",
-          "built": "平成10年築",
-          "land_area": "205.92",
-          "bldg_area": "1階 90.41",
-          "notes": "修繕不要 / 有 3台分 / 無",
-          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-222.html"
         }
       ],
       "list_url": "https://www.city.ozu.ehime.jp/akiyabank/search/search.php",
