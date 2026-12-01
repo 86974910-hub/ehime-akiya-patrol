@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 676,
+    "total_count": 677,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 605,
+    "sale_count": 606,
     "rent_count": 71,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,16 +11,16 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 21,
+    "recent_7days_count": 18,
     "recent_changes_7d": {
-      "new_count": 18,
-      "price_down_count": 3,
-      "closed_count": 11
+      "new_count": 16,
+      "price_down_count": 2,
+      "closed_count": 9
     },
-    "last_updated": "2026-12-01 05:16",
+    "last_updated": "2026-12-02 05:15",
     "region_counts": {
       "東予": 369,
-      "中予": 69,
+      "中予": 70,
       "南予": 238
     }
   },
@@ -45,8 +45,8 @@
       },
       "recent_changes_7d": {
         "new_count": 2,
-        "price_down_count": 1,
-        "closed_count": 1
+        "price_down_count": 0,
+        "closed_count": 0
       },
       "subsidy": {
         "municipality": "今治市",
@@ -222,7 +222,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "西条市",
@@ -396,9 +396,9 @@
         "good_cond": 1
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "四国中央市",
@@ -484,7 +484,7 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
         "closed_count": 0
       },
@@ -556,25 +556,25 @@
     {
       "name": "伊予市",
       "region": "中予",
-      "count": 8,
-      "sale_count": 8,
+      "count": 9,
+      "sale_count": 9,
       "rent_count": 0,
       "price_stats": {
-        "min_man": 200.0,
+        "min_man": 20.0,
         "max_man": 3490.0,
-        "median_man": 575.0
+        "median_man": 550.0
       },
       "tags": {
-        "under_100": 0,
+        "under_100": 1,
         "farm": 0,
         "sea": 1,
         "parking": 4,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 3,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 3
       },
       "subsidy": {
         "municipality": "伊予市",
@@ -597,6 +597,19 @@
         "official_url": "https://akisapo-iyo.com/"
       },
       "featured": [
+        {
+          "id": "第８８号",
+          "status": "新着",
+          "district": "大平",
+          "kind": "売買",
+          "price": "２０万円",
+          "layout": "",
+          "built": "大正８年",
+          "land_area": "７７０．６５㎡",
+          "bldg_area": "１７７．４６㎡",
+          "notes": "無し / 庭あり / 都市計画区域外",
+          "url": "https://akisapo-iyo.com/akiya_bank/10071"
+        },
         {
           "id": "第８７号",
           "status": "新着",
@@ -622,19 +635,6 @@
           "bldg_area": "２２０．９１㎡（店舗 ２１２．８８㎡）",
           "notes": "１７台（うち貸駐車場１４台） / 庭あり 倉庫あり / 都市計画区域外",
           "url": "https://akisapo-iyo.com/akiya_bank/10006"
-        },
-        {
-          "id": "第８４号",
-          "status": "新着(初回ベースライン)",
-          "district": "中村",
-          "kind": "売買",
-          "price": "１,５００万円",
-          "layout": "",
-          "built": "昭和５７年",
-          "land_area": "３８８．２７㎡",
-          "bldg_area": "１１７．３２㎡",
-          "notes": "４台可 / 庭あり・車庫あり・倉庫あり / 市街化調整区域",
-          "url": "https://akisapo-iyo.com/akiya_bank/9998"
         }
       ],
       "list_url": "https://akisapo-iyo.com/akiya_list",
@@ -1087,9 +1087,9 @@
         "good_cond": 5
       },
       "recent_changes_7d": {
-        "new_count": 3,
+        "new_count": 2,
         "price_down_count": 0,
-        "closed_count": 3
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "大洲市",
@@ -1665,7 +1665,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 0
       },
       "subsidy": {
         "municipality": "愛南町",
