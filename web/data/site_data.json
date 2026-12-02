@@ -11,13 +11,13 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 18,
+    "recent_7days_count": 19,
     "recent_changes_7d": {
       "new_count": 16,
-      "price_down_count": 2,
+      "price_down_count": 3,
       "closed_count": 9
     },
-    "last_updated": "2026-12-02 05:15",
+    "last_updated": "2026-12-03 05:17",
     "region_counts": {
       "東予": 369,
       "中予": 70,
@@ -1176,7 +1176,7 @@
       },
       "recent_changes_7d": {
         "new_count": 0,
-        "price_down_count": 0,
+        "price_down_count": 1,
         "closed_count": 0
       },
       "subsidy": {
@@ -1200,6 +1200,19 @@
         "official_url": "https://www.city.seiyo.ehime.jp/kakuka/kensetsu/kensetsu/akiya/15809.html"
       },
       "featured": [
+        {
+          "id": "2-167",
+          "status": "値下げ(1,380万円→1,290万円)",
+          "district": "宇和町田苗真土1925番地",
+          "kind": "売買",
+          "price": "1,290万円",
+          "layout": "3ＳＬＤＫ",
+          "built": "平成23年",
+          "land_area": "447.07㎡",
+          "bldg_area": "120.51㎡",
+          "notes": "補修:多少の補修必要 / 駐車場:有(2台) / ペット:室内可 / 農地:無 / ・現況のままの引き渡しです。",
+          "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def502006cba4ee8ae0c813ce9f9a9bcf8ed0c7988ac7e27a924465a720cafe1c448fdf2f32bad176c6d2717f05e3bb08aa7b758927172deb7c15b60b7b24c58ebb4415801bb15773408c197b947ec80f1f5209c8ce0f09968161df8f11e34787f107934f664faee"
+        },
         {
           "id": "3-01",
           "status": "新着(ソース拡充ベースライン)",
@@ -1225,19 +1238,6 @@
           "bldg_area": "56.99㎡",
           "notes": "補修:大幅な補修必 / ペット:室内可 / 農地:無 / 海の近くで、自然を感じながらのびのびと過ごせる平屋住宅です。",
           "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def50200ed82c86484231c3365edcbe760fc1cb80cb461f56b0de3b1c186f32706f06f8124b0f247cfeed3ab53bdffe0e4aa28b95cf9cd30026b79344e5c40d1c13e7f6c8e947d853d99aed82f6bc523e4d9891773999bebee2a697863415db6e28f65c9bbd3a989"
-        },
-        {
-          "id": "5-76",
-          "status": "新着(ソース拡充ベースライン)",
-          "district": "三瓶町周木6番耕地96番地",
-          "kind": "売買",
-          "price": "100万円",
-          "layout": "6ＤＫ",
-          "built": "昭和59年",
-          "land_area": "141.03㎡",
-          "bldg_area": "139.07㎡",
-          "notes": "補修:多少の補修必要 / ペット:室内可 / 農地:無 / 地図を表示（Googleマップ）",
-          "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def50200e5178ddf07440bd7ef1171acb9d14d7eb46290a45ed9f73b3dd0b9754e4d850dfb336c12261e75a6d1a70944f71213932e6647125e3ca577b6211d07e94e8b4271e48864ae199dc697b02f8a1d1b8327804a48c7269286381aa3344ba501928f81ab806d"
         }
       ],
       "list_url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank",
