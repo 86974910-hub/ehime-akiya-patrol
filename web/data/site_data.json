@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 677,
+    "total_count": 678,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 606,
+    "sale_count": 607,
     "rent_count": 71,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,17 +11,17 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 19,
+    "recent_7days_count": 14,
     "recent_changes_7d": {
-      "new_count": 16,
+      "new_count": 11,
       "price_down_count": 3,
-      "closed_count": 9
+      "closed_count": 7
     },
-    "last_updated": "2026-12-03 05:17",
+    "last_updated": "2026-12-04 05:16",
     "region_counts": {
       "東予": 369,
       "中予": 70,
-      "南予": 238
+      "南予": 239
     }
   },
   "municipalities": [
@@ -222,7 +222,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "西条市",
@@ -396,7 +396,7 @@
         "good_cond": 1
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
         "closed_count": 1
       },
@@ -562,7 +562,7 @@
       "price_stats": {
         "min_man": 20.0,
         "max_man": 3490.0,
-        "median_man": 550.0
+        "median_man": 480.0
       },
       "tags": {
         "under_100": 1,
@@ -572,9 +572,9 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 3,
-        "price_down_count": 0,
-        "closed_count": 3
+        "new_count": 2,
+        "price_down_count": 1,
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "伊予市",
@@ -823,7 +823,7 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 3,
+        "new_count": 0,
         "price_down_count": 0,
         "closed_count": 0
       },
@@ -913,7 +913,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "宇和島市",
@@ -1000,7 +1000,7 @@
       },
       "recent_changes_7d": {
         "new_count": 2,
-        "price_down_count": 2,
+        "price_down_count": 1,
         "closed_count": 0
       },
       "subsidy": {
@@ -1089,7 +1089,7 @@
       "recent_changes_7d": {
         "new_count": 2,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "大洲市",
@@ -1159,25 +1159,25 @@
     {
       "name": "西予市",
       "region": "南予",
-      "count": 70,
-      "sale_count": 66,
+      "count": 71,
+      "sale_count": 67,
       "rent_count": 4,
       "price_stats": {
         "min_man": 10.0,
         "max_man": 2900.0,
-        "median_man": 465.0
+        "median_man": 450.0
       },
       "tags": {
         "under_100": 11,
-        "farm": 38,
+        "farm": 39,
         "sea": 1,
-        "parking": 49,
+        "parking": 50,
         "good_cond": 11
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 1,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "西予市",
@@ -1200,6 +1200,19 @@
         "official_url": "https://www.city.seiyo.ehime.jp/kakuka/kensetsu/kensetsu/akiya/15809.html"
       },
       "featured": [
+        {
+          "id": "1-09",
+          "status": "新着",
+          "district": "明浜町俵津3番耕地367番地3",
+          "kind": "売買",
+          "price": "300万円",
+          "layout": "9ＤＫ",
+          "built": "昭和51年",
+          "land_area": "215.10㎡",
+          "bldg_area": "269.79㎡",
+          "notes": "補修:多少の補修必要 / 駐車場:有(1台) / ペット:室外可 / 農地:無 / 地図を表示（Googleマップ）",
+          "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def50200bfbf139e33e374bcf0db36db2fe1ef86d74ae6572fcfc6d99bf67ad1c46c3966048fc71216f2fc86b73cfa877704bec413c861d3a05af355d623cf967095dc77566f591f3b0e9370ef00b37f7ce012a523f19a73dcf4f622b4537e94eb5d9a6eff915f01"
+        },
         {
           "id": "2-167",
           "status": "値下げ(1,380万円→1,290万円)",
@@ -1225,19 +1238,6 @@
           "bldg_area": "79.86㎡",
           "notes": "補修:補修は不要 / 駐車場:有(1台) / ペット:ネット回線状況 / 農地:無 / 別棟倉庫あり",
           "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def5020058810ec37893e211567c88facdc203703c72e26e897cfaaeebb9a67d0ff4a51a0e830f2306b74d7b326b886ff5450722a9ed15ff24dbaf46a520a3109daf5be57c2c9cd6cc29cd0913e45dfd1f135bbf58e2b3fa57dcbd6e1c87e0dfd392e4c11492a43a"
-        },
-        {
-          "id": "5-67",
-          "status": "新着(ソース拡充ベースライン)",
-          "district": "三瓶町二及2番耕地669番地",
-          "kind": "売買",
-          "price": "50万円",
-          "layout": "2ＤＫ",
-          "built": "昭和48年",
-          "land_area": "152.00㎡",
-          "bldg_area": "56.99㎡",
-          "notes": "補修:大幅な補修必 / ペット:室内可 / 農地:無 / 海の近くで、自然を感じながらのびのびと過ごせる平屋住宅です。",
-          "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def50200ed82c86484231c3365edcbe760fc1cb80cb461f56b0de3b1c186f32706f06f8124b0f247cfeed3ab53bdffe0e4aa28b95cf9cd30026b79344e5c40d1c13e7f6c8e947d853d99aed82f6bc523e4d9891773999bebee2a697863415db6e28f65c9bbd3a989"
         }
       ],
       "list_url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank",
@@ -1311,9 +1311,9 @@
         "good_cond": 1
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 0
       },
       "subsidy": {
         "municipality": "内子町",
