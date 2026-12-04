@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 678,
+    "total_count": 680,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 607,
+    "sale_count": 609,
     "rent_count": 71,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,17 +11,17 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 14,
+    "recent_7days_count": 13,
     "recent_changes_7d": {
-      "new_count": 11,
+      "new_count": 10,
       "price_down_count": 3,
-      "closed_count": 7
+      "closed_count": 10
     },
-    "last_updated": "2026-12-04 05:16",
+    "last_updated": "2026-12-05 05:17",
     "region_counts": {
       "東予": 369,
-      "中予": 70,
-      "南予": 239
+      "中予": 71,
+      "南予": 240
     }
   },
   "municipalities": [
@@ -44,7 +44,7 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 0,
         "price_down_count": 0,
         "closed_count": 0
       },
@@ -310,7 +310,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "新居浜市",
@@ -468,25 +468,25 @@
     {
       "name": "松山市",
       "region": "中予",
-      "count": 32,
-      "sale_count": 13,
+      "count": 33,
+      "sale_count": 14,
       "rent_count": 19,
       "price_stats": {
-        "min_man": 150.0,
+        "min_man": 20.0,
         "max_man": 5980.0,
         "median_man": 300.0
       },
       "tags": {
-        "under_100": 0,
+        "under_100": 1,
         "farm": 0,
-        "sea": 7,
+        "sea": 8,
         "parking": 6,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "松山市",
@@ -509,6 +509,19 @@
         "official_url": "https://www.city.matsuyama.ehime.jp/"
       },
       "featured": [
+        {
+          "id": "naka_ooura_sale_0209",
+          "status": "新着",
+          "district": "中島・中島大浦",
+          "kind": "売買",
+          "price": "200,000 円",
+          "layout": "2LDK以下",
+          "built": "1976年（築50年）",
+          "land_area": "",
+          "bldg_area": "",
+          "notes": "和室×3, DK, 倉庫",
+          "url": "https://ritou-akiya.com/house/naka_ooura_sale_0209"
+        },
         {
           "id": "naka_obama_0203",
           "status": "新着",
@@ -534,19 +547,6 @@
           "bldg_area": "",
           "notes": "三津浜港からすぐの新築倉庫 / 駐車場:約4台 / 設備:上下水道。",
           "url": "https://www.mitsuhamaru.com/detail/index.php?id=221"
-        },
-        {
-          "id": "mitsu_242",
-          "status": "新着(ソース拡充ベースライン)",
-          "district": "三津浜・住吉2",
-          "kind": "売買",
-          "price": "350万円",
-          "layout": "",
-          "built": "昭和38年",
-          "land_area": "91.43㎡",
-          "bldg_area": "1F 78.14㎡　2F65.78㎡",
-          "notes": "住吉公園からすぐ！三津浜商店街の住居物件 / 駐車場:なし / 設備:都市ガス、下水道",
-          "url": "https://www.mitsuhamaru.com/detail/index.php?id=242"
         }
       ],
       "list_url": "https://ritou-akiya.com/house",
@@ -735,7 +735,7 @@
         "good_cond": 6
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
         "closed_count": 0
       },
@@ -1471,25 +1471,25 @@
     {
       "name": "松野町",
       "region": "南予",
-      "count": 5,
-      "sale_count": 4,
+      "count": 6,
+      "sale_count": 5,
       "rent_count": 1,
       "price_stats": {
-        "min_man": 550.0,
+        "min_man": 30.0,
         "max_man": 550.0,
-        "median_man": 550.0
+        "median_man": 290.0
       },
       "tags": {
-        "under_100": 0,
-        "farm": 2,
+        "under_100": 1,
+        "farm": 3,
         "sea": 0,
-        "parking": 4,
+        "parking": 5,
         "good_cond": 1
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "松野町",
@@ -1512,6 +1512,19 @@
         "official_url": "https://www.town.matsuno.ehime.jp/site/akiya/"
       },
       "featured": [
+        {
+          "id": "No.44",
+          "status": "新着",
+          "district": "延野々",
+          "kind": "売買",
+          "price": "30万円（要相談）",
+          "layout": "間取り図のとおり Ｎｏ44 延野々の家 間取り図 [PDFファイル／1.09MB]",
+          "built": "昭和49年建築",
+          "land_area": "484.79平方メートル",
+          "bldg_area": "148.71平方メートル",
+          "notes": "倉庫(鉄骨造177.80平方メートル）、駐車場あり / 現状での引き渡しになります。登記費用は買い主の負担となります。家財等の処分については、要相談。 農地（田23平方メートル、畑6406平方メートル）、山林4,506平方メートル、原野61",
+          "url": "https://www.town.matsuno.ehime.jp/site/akiya/18337.html"
+        },
         {
           "id": "No.32",
           "status": "新着(初回ベースライン)",
@@ -1537,19 +1550,6 @@
           "bldg_area": "117.11平方メートル",
           "notes": "倉庫あり / 現状での引き渡しになります。（家財の処分等については、要相談） 農地、山林（畑が約8,000平方メートル、山林が約90,000平方メートル）を含んだ売買価格であり、農地について農業委員会の届出が必要となります。",
           "url": "https://www.town.matsuno.ehime.jp/site/akiya/17998.html"
-        },
-        {
-          "id": "No.43",
-          "status": "新着(初回ベースライン)",
-          "district": "豊岡(豊岡後地区）",
-          "kind": "売買",
-          "price": "要相談",
-          "layout": "間取り図のとおり 間取り図Ｎｏ43 [PDFファイル／1006KB]",
-          "built": "昭和48年建築",
-          "land_area": "680.70平方メートル",
-          "bldg_area": "93.30平方メートル",
-          "notes": "倉庫、駐車場あり / 現状での引き渡しになります。（家財の処分等については、要相談）",
-          "url": "https://www.town.matsuno.ehime.jp/site/akiya/18219.html"
         }
       ],
       "list_url": "https://www.town.matsuno.ehime.jp/site/akiya/",
