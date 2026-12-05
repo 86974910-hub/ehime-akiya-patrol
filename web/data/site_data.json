@@ -11,13 +11,13 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 13,
+    "recent_7days_count": 12,
     "recent_changes_7d": {
-      "new_count": 10,
+      "new_count": 9,
       "price_down_count": 3,
       "closed_count": 10
     },
-    "last_updated": "2026-12-05 05:17",
+    "last_updated": "2026-12-06 05:16",
     "region_counts": {
       "東予": 369,
       "中予": 71,
@@ -1087,7 +1087,7 @@
         "good_cond": 5
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 1,
         "price_down_count": 0,
         "closed_count": 1
       },
