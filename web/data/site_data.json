@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 680,
+    "total_count": 687,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 609,
+    "sale_count": 616,
     "rent_count": 71,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,17 +11,17 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 10,
+    "recent_7days_count": 17,
     "recent_changes_7d": {
-      "new_count": 7,
+      "new_count": 14,
       "price_down_count": 3,
-      "closed_count": 10
+      "closed_count": 15
     },
-    "last_updated": "2026-12-07 05:16",
+    "last_updated": "2026-12-08 05:18",
     "region_counts": {
-      "東予": 369,
-      "中予": 71,
-      "南予": 240
+      "東予": 374,
+      "中予": 72,
+      "南予": 241
     }
   },
   "municipalities": [
@@ -116,8 +116,8 @@
     {
       "name": "上島町",
       "region": "東予",
-      "count": 162,
-      "sale_count": 144,
+      "count": 163,
+      "sale_count": 145,
       "rent_count": 18,
       "price_stats": {
         "min_man": 1.0,
@@ -125,14 +125,14 @@
         "median_man": 200.0
       },
       "tags": {
-        "under_100": 55,
+        "under_100": 56,
         "farm": 1,
-        "sea": 162,
+        "sea": 163,
         "parking": 0,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 2,
         "price_down_count": 0,
         "closed_count": 0
       },
@@ -158,6 +158,19 @@
       },
       "featured": [
         {
+          "id": "#222",
+          "status": "新着",
+          "district": "弓削島",
+          "kind": "売買",
+          "price": "５４.８万円",
+          "layout": "5DK",
+          "built": "53年",
+          "land_area": "181.18㎡",
+          "bldg_area": "141.62㎡",
+          "notes": "木造瓦・亜鉛メッキ鋼板葺2階建",
+          "url": "https://kamijima-life.jp/residences/222/"
+        },
+        {
           "id": "#241",
           "status": "新着",
           "district": "弓削島",
@@ -182,19 +195,6 @@
           "bldg_area": "",
           "notes": "宅地・畑",
           "url": "https://kamijima-life.jp/residences/221/"
-        },
-        {
-          "id": "#000",
-          "status": "新着(初回ベースライン)",
-          "district": "上島町弓削引野898-23",
-          "kind": "売買",
-          "price": "18,800円(令和8年度）",
-          "layout": "３ＬＤＫ",
-          "built": "H14",
-          "land_area": "",
-          "bldg_area": "",
-          "notes": "RC4階建 1F",
-          "url": "https://kamijima-life.jp/residences/000/"
         }
       ],
       "list_url": "https://kamijima-life.jp/residence/archive/",
@@ -204,8 +204,8 @@
     {
       "name": "西条市",
       "region": "東予",
-      "count": 76,
-      "sale_count": 70,
+      "count": 80,
+      "sale_count": 74,
       "rent_count": 6,
       "price_stats": {
         "min_man": 60.0,
@@ -214,13 +214,13 @@
       },
       "tags": {
         "under_100": 5,
-        "farm": 17,
+        "farm": 19,
         "sea": 3,
         "parking": 12,
         "good_cond": 9
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 4,
         "price_down_count": 0,
         "closed_count": 1
       },
@@ -246,43 +246,43 @@
       },
       "featured": [
         {
-          "id": "No.108",
-          "status": "新着(初回ベースライン)",
-          "district": "大町",
+          "id": "No.058",
+          "status": "新着",
+          "district": "吉田",
           "kind": "売却",
-          "price": "売却： 60 万 円 賃貸（月額）： 円",
+          "price": "売却： 750 万 円 賃貸（月額）： 円",
           "layout": "",
-          "built": "昭和 33 年",
-          "land_area": "267.55㎡",
-          "bldg_area": "69.48㎡",
-          "notes": "広い敷地、家庭菜園可。 / 大幅な補修が必要 / ・再建築不可・進入路が狭いため車の通行不可 ・敷地内に小屋（２階建て×２棟）あり ・各部屋に床の沈み・軋み、部分的な外壁の剥がれ箇所あり。 ・写真は撮影時のもの（2020 年 6 月）",
-          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/86890.pdf"
+          "built": "昭和 43 年",
+          "land_area": "516.40㎡",
+          "bldg_area": "102.62㎡",
+          "notes": "静かな住宅地の南向き物件。家庭菜園可能。 / 多少の補修は必要 / ・納屋あり（1 階 2 階物置利用） ・敷地内で家庭菜園可能。 ・写真は撮影時のもの（2018 年 10 月） １Ｆ ２Ｆ",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/84870.pdf"
         },
         {
-          "id": "No.232",
-          "status": "新着(初回ベースライン)",
-          "district": "広江",
+          "id": "No.343",
+          "status": "新着",
+          "district": "小松町安井",
           "kind": "売却",
-          "price": "売却： 100 万 円 賃貸（月額）： 円",
+          "price": "売却： 300 万 円 賃貸（月額）： 円",
           "layout": "",
-          "built": "不詳",
-          "land_area": "570.80㎡",
-          "bldg_area": "120.83㎡",
-          "notes": "閑静な住宅街に立地する平屋物件。 / 大幅な補修が必要 / ・家庭菜園可能 ・外壁・天井・床にいたみあり ・写真は撮影時のもの（2023 年 4 月）",
-          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/84911.pdf"
+          "built": "築年数不詳",
+          "land_area": "868.41㎡",
+          "bldg_area": "198.07㎡",
+          "notes": "国道近くの2階建て物件。 / 多少の補修は必要 / 農地同時売却 畑：324 ㎡ ・写真は撮影時のもの（2025 年 7 月） １F ２F",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/88541.pdf"
         },
         {
-          "id": "No.254",
-          "status": "新着(初回ベースライン)",
-          "district": "喜多川",
-          "kind": "賃貸",
-          "price": "売却： 万円 賃貸（月額）： 7 万５千 円",
+          "id": "No.290",
+          "status": "新着",
+          "district": "吉田",
+          "kind": "売却",
+          "price": "売却： 280 万 円 賃貸（月額）： 円",
           "layout": "",
-          "built": "平成 14 年",
-          "land_area": "462.49㎡",
-          "bldg_area": "112.62㎡",
-          "notes": "2階居住スペース賃貸。 / 補修は不要 / ・敷金２か月分・礼金１か月分・駐車場代別途必要（料金要相談） ・ペットの飼育不可 ・希望があれば、農地の賃貸可 ・１階駐車スペース、２階居住スペース ・写真は撮影時のもの（2023 年 6 月）",
-          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/84921.pdf"
+          "built": "S42 年築（S61 増築）",
+          "land_area": "742.20㎡",
+          "bldg_area": "164.14㎡",
+          "notes": "閑静な住宅街の付属屋付き物件。 / 多少の補修は必要 / ・一部床の沈みあり ・付属屋 2 棟あり ・台所 2 か所あり ・写真は撮影時のもの（2024 年 5 月） １F ２F",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/86196.pdf"
         }
       ],
       "list_url": "https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/akiya-bank.html",
@@ -556,25 +556,25 @@
     {
       "name": "伊予市",
       "region": "中予",
-      "count": 9,
-      "sale_count": 9,
+      "count": 10,
+      "sale_count": 10,
       "rent_count": 0,
       "price_stats": {
         "min_man": 20.0,
         "max_man": 3490.0,
-        "median_man": 480.0
+        "median_man": 432.1
       },
       "tags": {
         "under_100": 1,
         "farm": 0,
-        "sea": 1,
+        "sea": 2,
         "parking": 4,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 3,
         "price_down_count": 1,
-        "closed_count": 2
+        "closed_count": 3
       },
       "subsidy": {
         "municipality": "伊予市",
@@ -597,6 +597,19 @@
         "official_url": "https://akisapo-iyo.com/"
       },
       "featured": [
+        {
+          "id": "第８９号",
+          "status": "新着",
+          "district": "双海町串",
+          "kind": "売買",
+          "price": "２００万円",
+          "layout": "",
+          "built": "おおよそ築５１年",
+          "land_area": "１０１．８４㎡",
+          "bldg_area": "不明",
+          "notes": "無し / 倉庫あり / 都市計画区域外",
+          "url": "https://akisapo-iyo.com/akiya_bank/10084"
+        },
         {
           "id": "第８８号",
           "status": "新着",
@@ -622,19 +635,6 @@
           "bldg_area": "１６２．４５㎡",
           "notes": "４台可 / 庭あり・倉庫あり / 都市計画区域外",
           "url": "https://akisapo-iyo.com/akiya_bank/10047"
-        },
-        {
-          "id": "第８６号",
-          "status": "新着",
-          "district": "双海町上灘",
-          "kind": "売買",
-          "price": "３,４９０万円",
-          "layout": "",
-          "built": "昭和４９年（店舗 昭和４３年）",
-          "land_area": "１２１９．６３㎡",
-          "bldg_area": "２２０．９１㎡（店舗 ２１２．８８㎡）",
-          "notes": "１７台（うち貸駐車場１４台） / 庭あり 倉庫あり / 都市計画区域外",
-          "url": "https://akisapo-iyo.com/akiya_bank/10006"
         }
       ],
       "list_url": "https://akisapo-iyo.com/akiya_list",
@@ -825,7 +825,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "砥部町",
@@ -1089,7 +1089,7 @@
       "recent_changes_7d": {
         "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "大洲市",
@@ -1489,7 +1489,7 @@
       "recent_changes_7d": {
         "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "松野町",
@@ -1559,25 +1559,25 @@
     {
       "name": "鬼北町",
       "region": "南予",
-      "count": 5,
-      "sale_count": 5,
+      "count": 6,
+      "sale_count": 6,
       "rent_count": 0,
       "price_stats": {
-        "min_man": 550.0,
+        "min_man": 190.0,
         "max_man": 1500.0,
-        "median_man": 950.0
+        "median_man": 765.0
       },
       "tags": {
         "under_100": 0,
         "farm": 1,
         "sea": 1,
-        "parking": 5,
+        "parking": 6,
         "good_cond": 1
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "鬼北町",
@@ -1600,6 +1600,19 @@
         "official_url": "https://kihoku.umiyama-kurashi.jp/"
       },
       "featured": [
+        {
+          "id": "626001",
+          "status": "新着",
+          "district": "日向谷(日吉地区)",
+          "kind": "売買",
+          "price": "190万円",
+          "layout": "4LDK以上",
+          "built": "44年",
+          "land_area": "",
+          "bldg_area": "117.34平米",
+          "notes": "駐車場:2台以上（露天） / ○自然豊かな日吉地区にあり、山間の眺望が良い物件です。道の駅 日吉夢産地などの商業地域までは車で３分です。 ○居宅２棟 母屋：98.23平米 離れ（附属家）：19.11平米 ○設備状況 母屋 トイレ：水洗（洋式",
+          "url": "https://kihoku.umiyama-kurashi.jp/t_bukken/%e6%97%a5%e5%90%91%e8%b0%b7%e3%80%94626001%e3%80%95/"
+        },
         {
           "id": "525003",
           "status": "新着(初回ベースライン)",
@@ -1625,19 +1638,6 @@
           "bldg_area": "235.22平米",
           "notes": "駐車場:2台以上（露天） / ○住宅街の静かな環境です。道の駅広見森の三角ぼうしなどの商業施設へもアクセス良好です。また予土線出目駅から徒歩５分圏内にあり、電車でのおでかけにも便利です。 ○農地付き空き家 畑 308平米 ○居宅２棟 194",
           "url": "https://kihoku.umiyama-kurashi.jp/t_bukken/%e5%87%ba%e7%9b%ae%e3%80%94525002%e3%80%95/"
-        },
-        {
-          "id": "426001",
-          "status": "新着(初回ベースライン)",
-          "district": "下大野(三島地区)",
-          "kind": "売買",
-          "price": "950万円",
-          "layout": "3DK",
-          "built": "27年",
-          "land_area": "361.46平米",
-          "bldg_area": "84.37平米",
-          "notes": "駐車場:2台以上（露天） / ○静かな住宅地にあり、近隣に下大野郵便局があります。近永の商業地域からは車で15分ほど、道の駅日吉夢産地までは車で12分ほどに位置し、お買い物に便利な立地です。 ○居宅 84.37平米 ○宅地 361.46平米",
-          "url": "https://kihoku.umiyama-kurashi.jp/t_bukken/%e4%b8%8b%e5%a4%a7%e9%87%8e%e3%80%94426001%e3%80%95/"
         }
       ],
       "list_url": "https://kihoku.umiyama-kurashi.jp/bukken_archive",
