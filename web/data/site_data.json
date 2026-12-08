@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 687,
+    "total_count": 690,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 616,
+    "sale_count": 619,
     "rent_count": 71,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,17 +11,17 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 17,
+    "recent_7days_count": 16,
     "recent_changes_7d": {
       "new_count": 14,
-      "price_down_count": 3,
-      "closed_count": 15
+      "price_down_count": 2,
+      "closed_count": 17
     },
-    "last_updated": "2026-12-08 05:18",
+    "last_updated": "2026-12-09 05:16",
     "region_counts": {
-      "東予": 374,
-      "中予": 72,
-      "南予": 241
+      "東予": 375,
+      "中予": 73,
+      "南予": 242
     }
   },
   "municipalities": [
@@ -132,7 +132,7 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 1,
         "price_down_count": 0,
         "closed_count": 0
       },
@@ -204,8 +204,8 @@
     {
       "name": "西条市",
       "region": "東予",
-      "count": 80,
-      "sale_count": 74,
+      "count": 81,
+      "sale_count": 75,
       "rent_count": 6,
       "price_stats": {
         "min_man": 60.0,
@@ -220,9 +220,9 @@
         "good_cond": 9
       },
       "recent_changes_7d": {
-        "new_count": 4,
+        "new_count": 5,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "西条市",
@@ -245,6 +245,19 @@
         "official_url": "https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/akiya-bank.html"
       },
       "featured": [
+        {
+          "id": "No.390",
+          "status": "新着",
+          "district": "福武",
+          "kind": "売却",
+          "price": "売却：270 万円",
+          "layout": "",
+          "built": "昭和49 年",
+          "land_area": "296㎡",
+          "bldg_area": "99.53㎡",
+          "notes": "静かな住環境の平屋物件。 / ・浄化槽設置不可のため、汲み取りのまま使用。 ・再建築の際は、架橋許可と通路幅の確保が必要。（費用については要相談） ・雨漏り跡、床のきしみあり。 ・田園居住地区 ・写真は、撮影時のもの（",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/88681.pdf"
+        },
         {
           "id": "No.058",
           "status": "新着",
@@ -270,19 +283,6 @@
           "bldg_area": "198.07㎡",
           "notes": "国道近くの2階建て物件。 / 多少の補修は必要 / 農地同時売却 畑：324 ㎡ ・写真は撮影時のもの（2025 年 7 月） １F ２F",
           "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/88541.pdf"
-        },
-        {
-          "id": "No.290",
-          "status": "新着",
-          "district": "吉田",
-          "kind": "売却",
-          "price": "売却： 280 万 円 賃貸（月額）： 円",
-          "layout": "",
-          "built": "S42 年築（S61 増築）",
-          "land_area": "742.20㎡",
-          "bldg_area": "164.14㎡",
-          "notes": "閑静な住宅街の付属屋付き物件。 / 多少の補修は必要 / ・一部床の沈みあり ・付属屋 2 棟あり ・台所 2 か所あり ・写真は撮影時のもの（2024 年 5 月） １F ２F",
-          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/86196.pdf"
         }
       ],
       "list_url": "https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/akiya-bank.html",
@@ -398,7 +398,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 0
       },
       "subsidy": {
         "municipality": "四国中央市",
@@ -486,7 +486,7 @@
       "recent_changes_7d": {
         "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "松山市",
@@ -556,19 +556,19 @@
     {
       "name": "伊予市",
       "region": "中予",
-      "count": 10,
-      "sale_count": 10,
+      "count": 11,
+      "sale_count": 11,
       "rent_count": 0,
       "price_stats": {
         "min_man": 20.0,
         "max_man": 3490.0,
-        "median_man": 432.1
+        "median_man": 384.3
       },
       "tags": {
         "under_100": 1,
         "farm": 0,
         "sea": 2,
-        "parking": 4,
+        "parking": 5,
         "good_cond": 0
       },
       "recent_changes_7d": {
@@ -598,6 +598,19 @@
       },
       "featured": [
         {
+          "id": "第９１号",
+          "status": "新着",
+          "district": "中山町出渕",
+          "kind": "売買",
+          "price": "１５０万円",
+          "layout": "",
+          "built": "昭和４８年",
+          "land_area": "２９０．８１㎡",
+          "bldg_area": "８２．６３㎡",
+          "notes": "３台可 / 庭あり・車庫あり / 都市計画区域外",
+          "url": "https://akisapo-iyo.com/akiya_bank/10120"
+        },
+        {
           "id": "第８９号",
           "status": "新着",
           "district": "双海町串",
@@ -622,19 +635,6 @@
           "bldg_area": "１７７．４６㎡",
           "notes": "無し / 庭あり / 都市計画区域外",
           "url": "https://akisapo-iyo.com/akiya_bank/10071"
-        },
-        {
-          "id": "第８７号",
-          "status": "新着",
-          "district": "中山町中山",
-          "kind": "売買",
-          "price": "３８４.３万円",
-          "layout": "",
-          "built": "昭和５２年",
-          "land_area": "３５２．０４㎡",
-          "bldg_area": "１６２．４５㎡",
-          "notes": "４台可 / 庭あり・倉庫あり / 都市計画区域外",
-          "url": "https://akisapo-iyo.com/akiya_bank/10047"
         }
       ],
       "list_url": "https://akisapo-iyo.com/akiya_list",
@@ -737,7 +737,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "久万高原町",
@@ -1000,7 +1000,7 @@
       },
       "recent_changes_7d": {
         "new_count": 0,
-        "price_down_count": 1,
+        "price_down_count": 0,
         "closed_count": 0
       },
       "subsidy": {
@@ -1087,9 +1087,9 @@
         "good_cond": 5
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "大洲市",
@@ -1471,25 +1471,25 @@
     {
       "name": "松野町",
       "region": "南予",
-      "count": 6,
-      "sale_count": 5,
+      "count": 7,
+      "sale_count": 6,
       "rent_count": 1,
       "price_stats": {
         "min_man": 30.0,
         "max_man": 550.0,
-        "median_man": 290.0
+        "median_man": 300.0
       },
       "tags": {
         "under_100": 1,
         "farm": 3,
         "sea": 0,
-        "parking": 5,
+        "parking": 6,
         "good_cond": 1
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 2,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 3
       },
       "subsidy": {
         "municipality": "松野町",
@@ -1512,6 +1512,19 @@
         "official_url": "https://www.town.matsuno.ehime.jp/site/akiya/"
       },
       "featured": [
+        {
+          "id": "No.45",
+          "status": "新着",
+          "district": "松丸",
+          "kind": "売買",
+          "price": "300万円",
+          "layout": "間取り図のとおり Ｎｏ45 松丸の家 間取り図 [PDFファイル／527KB]",
+          "built": "昭和52年建築",
+          "land_area": "388.43平方メートル",
+          "bldg_area": "116.34平方メートル",
+          "notes": "倉庫、駐車場あり / 現状での引き渡しになります。登記費用は買い主の負担となります。家財等の処分については、要相談。",
+          "url": "https://www.town.matsuno.ehime.jp/site/akiya/18361.html"
+        },
         {
           "id": "No.44",
           "status": "新着",
@@ -1537,19 +1550,6 @@
           "bldg_area": "",
           "notes": "駐車スペース：軽1台分 / 最近まで人が住んでいたため、比較的状態も良く、すぐに入居可能な物件です。近所にある畑も併せて借りることも可能。ご相談ください。",
           "url": "https://www.town.matsuno.ehime.jp/site/akiya/11761.html"
-        },
-        {
-          "id": "No.42",
-          "status": "新着(初回ベースライン)",
-          "district": "目黒(上目黒地区）",
-          "kind": "売買",
-          "price": "550万円（農地、山林を含んだ価格となります。） 賃借希望の場合は、要相談",
-          "layout": "間取り図のとおり 間取り図Ｎｏ42 [PDFファイル／830KB]",
-          "built": "築100年程度",
-          "land_area": "390.79平方メートル",
-          "bldg_area": "117.11平方メートル",
-          "notes": "倉庫あり / 現状での引き渡しになります。（家財の処分等については、要相談） 農地、山林（畑が約8,000平方メートル、山林が約90,000平方メートル）を含んだ売買価格であり、農地について農業委員会の届出が必要となります。",
-          "url": "https://www.town.matsuno.ehime.jp/site/akiya/17998.html"
         }
       ],
       "list_url": "https://www.town.matsuno.ehime.jp/site/akiya/",
