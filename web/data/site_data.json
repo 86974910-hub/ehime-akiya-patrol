@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 690,
+    "total_count": 692,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 619,
+    "sale_count": 621,
     "rent_count": 71,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,17 +11,17 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 16,
+    "recent_7days_count": 18,
     "recent_changes_7d": {
-      "new_count": 14,
-      "price_down_count": 2,
-      "closed_count": 17
+      "new_count": 15,
+      "price_down_count": 3,
+      "closed_count": 16
     },
-    "last_updated": "2026-12-09 05:16",
+    "last_updated": "2026-12-10 05:16",
     "region_counts": {
       "東予": 375,
       "中予": 73,
-      "南予": 242
+      "南予": 244
     }
   },
   "municipalities": [
@@ -213,7 +213,7 @@
         "median_man": 500.0
       },
       "tags": {
-        "under_100": 5,
+        "under_100": 6,
         "farm": 19,
         "sea": 3,
         "parking": 12,
@@ -221,8 +221,8 @@
       },
       "recent_changes_7d": {
         "new_count": 5,
-        "price_down_count": 0,
-        "closed_count": 2
+        "price_down_count": 1,
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "西条市",
@@ -572,9 +572,9 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 3,
+        "new_count": 2,
         "price_down_count": 1,
-        "closed_count": 3
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "伊予市",
@@ -983,23 +983,23 @@
     {
       "name": "八幡浜市",
       "region": "南予",
-      "count": 69,
-      "sale_count": 66,
+      "count": 70,
+      "sale_count": 67,
       "rent_count": 3,
       "price_stats": {
         "min_man": 40.0,
         "max_man": 3180.0,
-        "median_man": 415.0
+        "median_man": 400.0
       },
       "tags": {
         "under_100": 11,
         "farm": 0,
-        "sea": 8,
+        "sea": 9,
         "parking": 5,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 0,
         "closed_count": 0
       },
@@ -1025,6 +1025,19 @@
       },
       "featured": [
         {
+          "id": "No.315",
+          "status": "新着",
+          "district": "海暮らし",
+          "kind": "売買",
+          "price": "180 万円",
+          "layout": "6K",
+          "built": "1957年12月",
+          "land_area": "229.29㎡",
+          "bldg_area": "1階 62.80㎡ 2階 46.28㎡ 計 109.08㎡",
+          "notes": "中古（補修不要） / あり / 電気・プロパンガス・公営水道・公共下水道",
+          "url": "https://yawatahama-iju.com/akiya/21278/"
+        },
+        {
           "id": "No.314",
           "status": "新着",
           "district": "まち暮らし",
@@ -1049,19 +1062,6 @@
           "bldg_area": "1階 61.27㎡ 2階 41.40㎡ 計 102.67㎡",
           "notes": "中古（多少の補修必要【入居者負担】） / あり / 電気・公営水道・公共下水道・プロパンガス",
           "url": "https://yawatahama-iju.com/akiya/21272/"
-        },
-        {
-          "id": "No.234",
-          "status": "値下げ(330 万円→300 万円)",
-          "district": "海暮らし",
-          "kind": "売買",
-          "price": "300 万円",
-          "layout": "",
-          "built": "",
-          "land_area": "94.52㎡",
-          "bldg_area": "",
-          "notes": "更地",
-          "url": "https://yawatahama-iju.com/akiya/17644/"
         }
       ],
       "list_url": "https://yawatahama-iju.com/akiya/",
@@ -1071,8 +1071,8 @@
     {
       "name": "大洲市",
       "region": "南予",
-      "count": 26,
-      "sale_count": 24,
+      "count": 27,
+      "sale_count": 25,
       "rent_count": 2,
       "price_stats": {
         "min_man": 100.0,
@@ -1084,12 +1084,12 @@
         "farm": 3,
         "sea": 0,
         "parking": 0,
-        "good_cond": 5
+        "good_cond": 6
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "大洲市",
@@ -1112,6 +1112,19 @@
         "official_url": "https://www.city.ozu.ehime.jp/akiyabank/"
       },
       "featured": [
+        {
+          "id": "1-1-230",
+          "status": "新着",
+          "district": "大洲地域  新谷",
+          "kind": "売買",
+          "price": "1,080万円",
+          "layout": "",
+          "built": "平成29年築",
+          "land_area": "114.28",
+          "bldg_area": "1階 62.93",
+          "notes": "修繕不要 / 有 1台分 / 無",
+          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-230.html"
+        },
         {
           "id": "1-1-229",
           "status": "新着",
@@ -1137,19 +1150,6 @@
           "bldg_area": "1階 49.63",
           "notes": "修繕不要 / 無 / 無",
           "url": "https://www.city.ozu.ehime.jp/akiyabank/2-1-043.html"
-        },
-        {
-          "id": "1-1-227",
-          "status": "新着",
-          "district": "大洲地域  大洲",
-          "kind": "売買",
-          "price": "250万円",
-          "layout": "",
-          "built": "不詳",
-          "land_area": "204.95",
-          "bldg_area": "1階 37.52",
-          "notes": "購入の場合は若干修繕が必要 / 有 軽2台分 / 無",
-          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-227.html"
         }
       ],
       "list_url": "https://www.city.ozu.ehime.jp/akiyabank/search/search.php",
