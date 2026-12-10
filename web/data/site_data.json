@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 692,
+    "total_count": 694,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 621,
+    "sale_count": 623,
     "rent_count": 71,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,17 +11,17 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 18,
+    "recent_7days_count": 19,
     "recent_changes_7d": {
-      "new_count": 15,
-      "price_down_count": 3,
-      "closed_count": 16
+      "new_count": 17,
+      "price_down_count": 2,
+      "closed_count": 18
     },
-    "last_updated": "2026-12-10 05:16",
+    "last_updated": "2026-12-11 05:16",
     "region_counts": {
       "東予": 375,
-      "中予": 73,
-      "南予": 244
+      "中予": 74,
+      "南予": 245
     }
   },
   "municipalities": [
@@ -486,7 +486,7 @@
       "recent_changes_7d": {
         "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 3
       },
       "subsidy": {
         "municipality": "松山市",
@@ -807,13 +807,13 @@
     {
       "name": "砥部町",
       "region": "中予",
-      "count": 5,
-      "sale_count": 5,
+      "count": 6,
+      "sale_count": 6,
       "rent_count": 0,
       "price_stats": {
         "min_man": 500.0,
         "max_man": 2000.0,
-        "median_man": 1800.0
+        "median_man": 1700.0
       },
       "tags": {
         "under_100": 0,
@@ -823,7 +823,7 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 0,
         "closed_count": 1
       },
@@ -849,6 +849,19 @@
       },
       "featured": [
         {
+          "id": "第89号",
+          "status": "新着",
+          "district": "川井",
+          "kind": "売買",
+          "price": "500.0万円",
+          "layout": "6K",
+          "built": "昭和54年",
+          "land_area": "",
+          "bldg_area": "119.88㎡",
+          "notes": "売買物件 500.0万円 砥部町川井 / 6K",
+          "url": "https://e-iju.net/property/%e7%a9%ba%e3%81%8d%e5%ae%b6%e3%83%90%e3%83%b3%e3%82%af%e7%89%a9%e4%bb%b6%e7%ac%ac89%e5%8f%b7/"
+        },
+        {
           "id": "第88号",
           "status": "新着",
           "district": "砥部町内",
@@ -873,19 +886,6 @@
           "bldg_area": "86.11㎡",
           "notes": "売買物件 1820.0万円 砥部町岩谷口539-5 / 3LDK",
           "url": "https://e-iju.net/property/%e5%b2%a9%e8%b0%b7%e5%8f%a3%e3%80%80%e6%88%b8%e5%bb%ba%e3%81%a6%e2%91%a1/"
-        },
-        {
-          "id": "岩谷口　戸建て➀",
-          "status": "新着",
-          "district": "岩谷口539-3",
-          "kind": "売買",
-          "price": "1800.0万円",
-          "layout": "3LDK",
-          "built": "",
-          "land_area": "",
-          "bldg_area": "79.48㎡",
-          "notes": "売買物件 1800.0万円 砥部町岩谷口539-3 / 3LDK",
-          "url": "https://e-iju.net/property/%e5%b2%a9%e8%b0%b7%e5%8f%a3%e3%80%80%e6%88%b8%e5%bb%ba%e3%81%a6%e2%9e%80/"
         }
       ],
       "list_url": "https://e-iju.net/akiyashisetsu",
@@ -1159,25 +1159,25 @@
     {
       "name": "西予市",
       "region": "南予",
-      "count": 71,
-      "sale_count": 67,
+      "count": 72,
+      "sale_count": 68,
       "rent_count": 4,
       "price_stats": {
         "min_man": 10.0,
         "max_man": 2900.0,
-        "median_man": 450.0
+        "median_man": 445.0
       },
       "tags": {
         "under_100": 11,
-        "farm": 39,
+        "farm": 40,
         "sea": 1,
-        "parking": 50,
+        "parking": 51,
         "good_cond": 11
       },
       "recent_changes_7d": {
-        "new_count": 1,
-        "price_down_count": 1,
-        "closed_count": 1
+        "new_count": 2,
+        "price_down_count": 0,
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "西予市",
@@ -1200,6 +1200,19 @@
         "official_url": "https://www.city.seiyo.ehime.jp/kakuka/kensetsu/kensetsu/akiya/15809.html"
       },
       "featured": [
+        {
+          "id": "2-192",
+          "status": "新着",
+          "district": "宇和町伊延西626番地",
+          "kind": "売買",
+          "price": "380万円",
+          "layout": "4ＤＫ",
+          "built": "昭和23年",
+          "land_area": "898.70㎡",
+          "bldg_area": "76.23㎡",
+          "notes": "補修:多少の補修必要 / 駐車場:有(5台) / ペット:ネット回線状況 / 農地:無 / ・車での敷地侵入の際に若干の急傾斜があります。",
+          "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def50200ac2b448f83e8ce2647a3b0bf763e39c94e8f17c253621b938300e99f3d97bd93fad96cddf00ceabccf1668d6dcac457f3e24023ab350ca6afa7aeab75ed976c52fa2efb5c3f34ec200083db594d63fe48ea0a727de73d230c9165df0c5405fbb74309707"
+        },
         {
           "id": "1-09",
           "status": "新着",
@@ -1225,19 +1238,6 @@
           "bldg_area": "120.51㎡",
           "notes": "補修:多少の補修必要 / 駐車場:有(2台) / ペット:室内可 / 農地:無 / ・現況のままの引き渡しです。",
           "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def502006cba4ee8ae0c813ce9f9a9bcf8ed0c7988ac7e27a924465a720cafe1c448fdf2f32bad176c6d2717f05e3bb08aa7b758927172deb7c15b60b7b24c58ebb4415801bb15773408c197b947ec80f1f5209c8ce0f09968161df8f11e34787f107934f664faee"
-        },
-        {
-          "id": "3-01",
-          "status": "新着(ソース拡充ベースライン)",
-          "district": "野村町惣川3950番地1",
-          "kind": "売買",
-          "price": "100万円",
-          "layout": "4ＤＫ",
-          "built": "平成15年",
-          "land_area": "418.87㎡",
-          "bldg_area": "79.86㎡",
-          "notes": "補修:補修は不要 / 駐車場:有(1台) / ペット:ネット回線状況 / 農地:無 / 別棟倉庫あり",
-          "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def5020058810ec37893e211567c88facdc203703c72e26e897cfaaeebb9a67d0ff4a51a0e830f2306b74d7b326b886ff5450722a9ed15ff24dbaf46a520a3109daf5be57c2c9cd6cc29cd0913e45dfd1f135bbf58e2b3fa57dcbd6e1c87e0dfd392e4c11492a43a"
         }
       ],
       "list_url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank",
