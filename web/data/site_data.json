@@ -11,13 +11,13 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 17,
+    "recent_7days_count": 15,
     "recent_changes_7d": {
-      "new_count": 16,
+      "new_count": 14,
       "price_down_count": 1,
-      "closed_count": 17
+      "closed_count": 14
     },
-    "last_updated": "2026-12-12 05:15",
+    "last_updated": "2026-12-13 05:16",
     "region_counts": {
       "東予": 375,
       "中予": 74,
@@ -310,7 +310,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 0
       },
       "subsidy": {
         "municipality": "新居浜市",
@@ -484,9 +484,9 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 3
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "松山市",
@@ -1487,9 +1487,9 @@
         "good_cond": 1
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 3
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "松野町",
