@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 694,
+    "total_count": 695,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 623,
+    "sale_count": 624,
     "rent_count": 71,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,15 +11,15 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 15,
+    "recent_7days_count": 16,
     "recent_changes_7d": {
-      "new_count": 14,
+      "new_count": 15,
       "price_down_count": 1,
-      "closed_count": 14
+      "closed_count": 17
     },
-    "last_updated": "2026-12-14 05:15",
+    "last_updated": "2026-12-15 05:16",
     "region_counts": {
-      "東予": 375,
+      "東予": 376,
       "中予": 74,
       "南予": 245
     }
@@ -46,7 +46,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "今治市",
@@ -204,8 +204,8 @@
     {
       "name": "西条市",
       "region": "東予",
-      "count": 81,
-      "sale_count": 75,
+      "count": 82,
+      "sale_count": 76,
       "rent_count": 6,
       "price_stats": {
         "min_man": 60.0,
@@ -220,9 +220,9 @@
         "good_cond": 9
       },
       "recent_changes_7d": {
-        "new_count": 5,
+        "new_count": 6,
         "price_down_count": 1,
-        "closed_count": 1
+        "closed_count": 3
       },
       "subsidy": {
         "municipality": "西条市",
@@ -245,6 +245,19 @@
         "official_url": "https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/akiya-bank.html"
       },
       "featured": [
+        {
+          "id": "No.088",
+          "status": "新着",
+          "district": "三芳",
+          "kind": "売却",
+          "price": "売却： 750 万 円 賃貸（月額）： 円",
+          "layout": "",
+          "built": "昭和 45 年",
+          "land_area": "500.59㎡",
+          "bldg_area": "92.14㎡",
+          "notes": "敷地が広く、使い勝手バツグン。 / 多少の補修は必要 / ・床の一部修繕が必要。 ・ボイラーの設置が必要（現在は取り外している）。 ・雨水排水が隣家と共有のため、分離する必要がある。 ・写真は撮影時のもの（2019 年 12 月）",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/84881.pdf"
+        },
         {
           "id": "No.390",
           "status": "新着",
@@ -270,19 +283,6 @@
           "bldg_area": "102.62㎡",
           "notes": "静かな住宅地の南向き物件。家庭菜園可能。 / 多少の補修は必要 / ・納屋あり（1 階 2 階物置利用） ・敷地内で家庭菜園可能。 ・写真は撮影時のもの（2018 年 10 月） １Ｆ ２Ｆ",
           "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/84870.pdf"
-        },
-        {
-          "id": "No.343",
-          "status": "新着",
-          "district": "小松町安井",
-          "kind": "売却",
-          "price": "売却： 300 万 円 賃貸（月額）： 円",
-          "layout": "",
-          "built": "築年数不詳",
-          "land_area": "868.41㎡",
-          "bldg_area": "198.07㎡",
-          "notes": "国道近くの2階建て物件。 / 多少の補修は必要 / 農地同時売却 畑：324 ㎡ ・写真は撮影時のもの（2025 年 7 月） １F ２F",
-          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/88541.pdf"
         }
       ],
       "list_url": "https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/akiya-bank.html",
