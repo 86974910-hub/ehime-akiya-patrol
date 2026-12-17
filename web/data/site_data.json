@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 702,
+    "total_count": 705,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 630,
+    "sale_count": 633,
     "rent_count": 72,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -13,13 +13,13 @@
     "rent_median_yen": 33500,
     "recent_7days_count": 15,
     "recent_changes_7d": {
-      "new_count": 12,
-      "price_down_count": 3,
-      "closed_count": 14
+      "new_count": 13,
+      "price_down_count": 2,
+      "closed_count": 13
     },
-    "last_updated": "2026-12-17 05:17",
+    "last_updated": "2026-12-18 05:13",
     "region_counts": {
-      "東予": 377,
+      "東予": 380,
       "中予": 74,
       "南予": 251
     }
@@ -28,23 +28,23 @@
     {
       "name": "今治市",
       "region": "東予",
-      "count": 90,
-      "sale_count": 83,
+      "count": 91,
+      "sale_count": 84,
       "rent_count": 7,
       "price_stats": {
         "min_man": 10.0,
         "max_man": 8800.0,
-        "median_man": 325.0
+        "median_man": 350.0
       },
       "tags": {
         "under_100": 15,
         "farm": 4,
         "sea": 34,
-        "parking": 42,
+        "parking": 43,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 0,
         "closed_count": 1
       },
@@ -70,6 +70,19 @@
       },
       "featured": [
         {
+          "id": "今治26-050",
+          "status": "新着",
+          "district": "桜井・国分地区 国分",
+          "kind": "売買",
+          "price": "1380万円",
+          "layout": "3LDK",
+          "built": "2010年9月建築",
+          "land_area": "145.28㎡",
+          "bldg_area": "2㎡",
+          "notes": "安心の３台駐車可能なスペースがあり、前面道路も広く車通りも少ない為、 駐車に自信のない方はもちろんのこと、自信のある方もストレスなく駐車できるのは嬉しいポイント / 駐車場:有 / 3台",
+          "url": "https://iju-imabari.jp/akiya-bank/%e4%bb%8a%e6%b2%bb26-050/"
+        },
+        {
           "id": "伯方26-017",
           "status": "新着",
           "district": "伯方地区 伯方町木浦",
@@ -94,19 +107,6 @@
           "bldg_area": "101.18㎡",
           "notes": "駐車場:有 / 1台",
           "url": "https://iju-imabari.jp/akiya-bank/%e4%bb%8a%e6%b2%bb26-009/"
-        },
-        {
-          "id": "吉海25-022",
-          "status": "価格改定(380万円→250万円)",
-          "district": "大島地区(吉海・宮窪） 吉海町名",
-          "kind": "売買",
-          "price": "250万円",
-          "layout": "3DK",
-          "built": "",
-          "land_area": "511.08㎡",
-          "bldg_area": "85.57㎡",
-          "notes": "特記事項有 / 駐車場:有 / 5台",
-          "url": "https://iju-imabari.jp/akiya-bank/%e5%90%89%e6%b5%b725-022/"
         }
       ],
       "list_url": "https://iju-imabari.jp/vacant-house/",
@@ -204,8 +204,8 @@
     {
       "name": "西条市",
       "region": "東予",
-      "count": 82,
-      "sale_count": 76,
+      "count": 84,
+      "sale_count": 78,
       "rent_count": 6,
       "price_stats": {
         "min_man": 60.0,
@@ -213,15 +213,15 @@
         "median_man": 500.0
       },
       "tags": {
-        "under_100": 6,
-        "farm": 19,
+        "under_100": 7,
+        "farm": 20,
         "sea": 3,
         "parking": 12,
         "good_cond": 9
       },
       "recent_changes_7d": {
-        "new_count": 1,
-        "price_down_count": 1,
+        "new_count": 3,
+        "price_down_count": 0,
         "closed_count": 2
       },
       "subsidy": {
@@ -246,6 +246,32 @@
       },
       "featured": [
         {
+          "id": "No.392",
+          "status": "新着",
+          "district": "丹原町田野上方",
+          "kind": "売却",
+          "price": "売却： 100 万円",
+          "layout": "",
+          "built": "昭和38 年",
+          "land_area": "497.37㎡",
+          "bldg_area": "138.89㎡",
+          "notes": "自然豊かな住環境の物件。 / ・田園居住地区 ・納屋の屋根が隣家の方と水路に越境している為（同意書あり）再建築時対策が必要。 ・台所は土間となります。・屋根裏部屋有。 ・写真は撮影時のもの（2026 年9 月）",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/88871.pdf"
+        },
+        {
+          "id": "No.391",
+          "status": "新着",
+          "district": "丹原町今井",
+          "kind": "売却",
+          "price": "売却： 880 万 円 賃貸（月額）： 円",
+          "layout": "",
+          "built": "昭和38 年",
+          "land_area": "726.05㎡",
+          "bldg_area": "160.85㎡",
+          "notes": "のどかで便利な住環境の物件。 / 多少の補修は必要 / ・希望あれば農地同時売却 畑:331 ㎡・田:20 ㎡ ・写真は撮影時のもの（2025 年 2 月） 2F 1F",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/88870.pdf"
+        },
+        {
           "id": "No.088",
           "status": "新着",
           "district": "三芳",
@@ -257,32 +283,6 @@
           "bldg_area": "92.14㎡",
           "notes": "敷地が広く、使い勝手バツグン。 / 多少の補修は必要 / ・床の一部修繕が必要。 ・ボイラーの設置が必要（現在は取り外している）。 ・雨水排水が隣家と共有のため、分離する必要がある。 ・写真は撮影時のもの（2019 年 12 月）",
           "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/84881.pdf"
-        },
-        {
-          "id": "No.390",
-          "status": "新着",
-          "district": "福武",
-          "kind": "売却",
-          "price": "売却：270 万円",
-          "layout": "",
-          "built": "昭和49 年",
-          "land_area": "296㎡",
-          "bldg_area": "99.53㎡",
-          "notes": "静かな住環境の平屋物件。 / ・浄化槽設置不可のため、汲み取りのまま使用。 ・再建築の際は、架橋許可と通路幅の確保が必要。（費用については要相談） ・雨漏り跡、床のきしみあり。 ・田園居住地区 ・写真は、撮影時のもの（",
-          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/88681.pdf"
-        },
-        {
-          "id": "No.058",
-          "status": "新着",
-          "district": "吉田",
-          "kind": "売却",
-          "price": "売却： 750 万 円 賃貸（月額）： 円",
-          "layout": "",
-          "built": "昭和 43 年",
-          "land_area": "516.40㎡",
-          "bldg_area": "102.62㎡",
-          "notes": "静かな住宅地の南向き物件。家庭菜園可能。 / 多少の補修は必要 / ・納屋あり（1 階 2 階物置利用） ・敷地内で家庭菜園可能。 ・写真は撮影時のもの（2018 年 10 月） １Ｆ ２Ｆ",
-          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/84870.pdf"
         }
       ],
       "list_url": "https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/akiya-bank.html",
@@ -999,7 +999,7 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
         "closed_count": 1
       },
@@ -1087,9 +1087,9 @@
         "good_cond": 8
       },
       "recent_changes_7d": {
-        "new_count": 4,
+        "new_count": 3,
         "price_down_count": 1,
-        "closed_count": 3
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "大洲市",
