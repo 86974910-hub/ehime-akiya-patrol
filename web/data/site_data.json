@@ -15,9 +15,9 @@
     "recent_changes_7d": {
       "new_count": 13,
       "price_down_count": 2,
-      "closed_count": 16
+      "closed_count": 15
     },
-    "last_updated": "2026-12-19 05:16",
+    "last_updated": "2026-12-20 05:16",
     "region_counts": {
       "東予": 380,
       "中予": 74,
@@ -1001,7 +1001,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 0
       },
       "subsidy": {
         "municipality": "八幡浜市",
