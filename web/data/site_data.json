@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 708,
+    "total_count": 710,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 635,
+    "sale_count": 637,
     "rent_count": 73,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,15 +11,15 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 32000,
-    "recent_7days_count": 16,
+    "recent_7days_count": 20,
     "recent_changes_7d": {
-      "new_count": 14,
-      "price_down_count": 2,
-      "closed_count": 16
+      "new_count": 15,
+      "price_down_count": 5,
+      "closed_count": 19
     },
-    "last_updated": "2026-12-21 05:16",
+    "last_updated": "2026-12-22 05:16",
     "region_counts": {
-      "東予": 380,
+      "東予": 382,
       "中予": 75,
       "南予": 253
     }
@@ -45,8 +45,8 @@
       },
       "recent_changes_7d": {
         "new_count": 1,
-        "price_down_count": 0,
-        "closed_count": 1
+        "price_down_count": 2,
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "今治市",
@@ -116,8 +116,8 @@
     {
       "name": "上島町",
       "region": "東予",
-      "count": 163,
-      "sale_count": 145,
+      "count": 165,
+      "sale_count": 147,
       "rent_count": 18,
       "price_stats": {
         "min_man": 1.0,
@@ -127,14 +127,14 @@
       "tags": {
         "under_100": 56,
         "farm": 1,
-        "sea": 163,
+        "sea": 165,
         "parking": 0,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 0,
-        "price_down_count": 0,
-        "closed_count": 1
+        "new_count": 1,
+        "price_down_count": 1,
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "上島町",
@@ -158,6 +158,32 @@
       },
       "featured": [
         {
+          "id": "#242",
+          "status": "新着",
+          "district": "弓削島",
+          "kind": "売買",
+          "price": "500万円",
+          "layout": "",
+          "built": "",
+          "land_area": "223.27㎡",
+          "bldg_area": "",
+          "notes": "宅地",
+          "url": "https://kamijima-life.jp/residences/242/"
+        },
+        {
+          "id": "#193",
+          "status": "価格改定(3万/月→７００万円)",
+          "district": "生名島",
+          "kind": "売買",
+          "price": "７００万円",
+          "layout": "",
+          "built": "",
+          "land_area": "477.80㎡",
+          "bldg_area": "",
+          "notes": "宅地",
+          "url": "https://kamijima-life.jp/residences/193/"
+        },
+        {
           "id": "#222",
           "status": "新着",
           "district": "弓削島",
@@ -169,32 +195,6 @@
           "bldg_area": "141.62㎡",
           "notes": "木造瓦・亜鉛メッキ鋼板葺2階建",
           "url": "https://kamijima-life.jp/residences/222/"
-        },
-        {
-          "id": "#241",
-          "status": "新着",
-          "district": "弓削島",
-          "kind": "売買",
-          "price": "50万円",
-          "layout": "4DK",
-          "built": "57年",
-          "land_area": "124.83㎡",
-          "bldg_area": "93.15㎡",
-          "notes": "木造瓦葺2階建",
-          "url": "https://kamijima-life.jp/residences/241/"
-        },
-        {
-          "id": "#221",
-          "status": "新着(初回ベースライン)",
-          "district": "生名島",
-          "kind": "売買",
-          "price": "50万円",
-          "layout": "",
-          "built": "",
-          "land_area": "131.50㎡",
-          "bldg_area": "",
-          "notes": "宅地・畑",
-          "url": "https://kamijima-life.jp/residences/221/"
         }
       ],
       "list_url": "https://kamijima-life.jp/residence/archive/",
@@ -1313,7 +1313,7 @@
       "recent_changes_7d": {
         "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "内子町",
