@@ -1,27 +1,27 @@
 {
   "summary": {
-    "total_count": 715,
+    "total_count": 717,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 642,
-    "rent_count": 73,
+    "sale_count": 643,
+    "rent_count": 74,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
     "sale_median_man": 350.0,
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
-    "rent_median_yen": 32000,
-    "recent_7days_count": 19,
+    "rent_median_yen": 33500,
+    "recent_7days_count": 17,
     "recent_changes_7d": {
       "new_count": 14,
-      "price_down_count": 5,
+      "price_down_count": 3,
       "closed_count": 17
     },
-    "last_updated": "2026-12-24 05:15",
+    "last_updated": "2026-12-25 05:17",
     "region_counts": {
-      "東予": 383,
+      "東予": 384,
       "中予": 75,
-      "南予": 257
+      "南予": 258
     }
   },
   "municipalities": [
@@ -46,7 +46,7 @@
       "recent_changes_7d": {
         "new_count": 2,
         "price_down_count": 2,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "今治市",
@@ -116,9 +116,9 @@
     {
       "name": "上島町",
       "region": "東予",
-      "count": 165,
+      "count": 166,
       "sale_count": 147,
-      "rent_count": 18,
+      "rent_count": 19,
       "price_stats": {
         "min_man": 1.0,
         "max_man": 2700.0,
@@ -127,12 +127,12 @@
       "tags": {
         "under_100": 56,
         "farm": 1,
-        "sea": 165,
+        "sea": 166,
         "parking": 0,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 2,
         "price_down_count": 1,
         "closed_count": 1
       },
@@ -158,6 +158,19 @@
       },
       "featured": [
         {
+          "id": "#243",
+          "status": "新着",
+          "district": "生名島",
+          "kind": "賃貸",
+          "price": "4万円/月",
+          "layout": "5K",
+          "built": "50年",
+          "land_area": "174.65㎡",
+          "bldg_area": "148.12㎡",
+          "notes": "木造かわらぶき2階建",
+          "url": "https://kamijima-life.jp/residences/243/"
+        },
+        {
           "id": "#242",
           "status": "新着",
           "district": "弓削島",
@@ -182,19 +195,6 @@
           "bldg_area": "",
           "notes": "宅地",
           "url": "https://kamijima-life.jp/residences/193/"
-        },
-        {
-          "id": "#222",
-          "status": "新着",
-          "district": "弓削島",
-          "kind": "売買",
-          "price": "５４.８万円",
-          "layout": "5DK",
-          "built": "53年",
-          "land_area": "181.18㎡",
-          "bldg_area": "141.62㎡",
-          "notes": "木造瓦・亜鉛メッキ鋼板葺2階建",
-          "url": "https://kamijima-life.jp/residences/222/"
         }
       ],
       "list_url": "https://kamijima-life.jp/residence/archive/",
@@ -308,8 +308,8 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 1,
-        "price_down_count": 1,
+        "new_count": 0,
+        "price_down_count": 0,
         "closed_count": 0
       },
       "subsidy": {
@@ -913,7 +913,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "宇和島市",
@@ -1088,7 +1088,7 @@
       },
       "recent_changes_7d": {
         "new_count": 2,
-        "price_down_count": 1,
+        "price_down_count": 0,
         "closed_count": 4
       },
       "subsidy": {
@@ -1159,25 +1159,25 @@
     {
       "name": "西予市",
       "region": "南予",
-      "count": 74,
-      "sale_count": 70,
+      "count": 75,
+      "sale_count": 71,
       "rent_count": 4,
       "price_stats": {
         "min_man": 10.0,
         "max_man": 2900.0,
-        "median_man": 420.0
+        "median_man": 440.0
       },
       "tags": {
         "under_100": 11,
-        "farm": 42,
+        "farm": 43,
         "sea": 1,
-        "parking": 52,
+        "parking": 53,
         "good_cond": 11
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 2,
         "price_down_count": 0,
-        "closed_count": 3
+        "closed_count": 4
       },
       "subsidy": {
         "municipality": "西予市",
@@ -1200,6 +1200,19 @@
         "official_url": "https://www.city.seiyo.ehime.jp/kakuka/kensetsu/kensetsu/akiya/15809.html"
       },
       "featured": [
+        {
+          "id": "2-193",
+          "status": "新着",
+          "district": "宇和町永長925番地",
+          "kind": "売買",
+          "price": "800万円",
+          "layout": "7ＤＫ",
+          "built": "大正1年",
+          "land_area": "2,375.73㎡",
+          "bldg_area": "166.77㎡",
+          "notes": "補修:多少の補修必要 / 駐車場:有(3台) / ペット:室内可 / 農地:有 / ・925番地には他にも倉庫・土蔵・付属建物等があり、すべての建物を含みます。",
+          "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def50200e4419016f60fdfe360fb7cbe4fec07e109347ce47f8008517d6b670bf7255ae5bf734a73aacf3b08f8ad549c403ed845a1a2ea7aaec0ae21100f8451ab063b982c22862e27cfc7dc3e6736e60973bc9245d73b9bc26ab36a163bb1f3d335999e4dd8e4a2"
+        },
         {
           "id": "3-40",
           "status": "新着",
@@ -1225,19 +1238,6 @@
           "bldg_area": "104.27㎡",
           "notes": "補修:多少の補修必要 / 駐車場:有(1台) / ペット:ネット回線状況 / 農地:有 / 別棟の倉庫があります。",
           "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def50200d5540d7d384a3d75ac2562e5ed0aa6d8b8cbd531bb5ab46fc1dc8abed2ad318237c6a7fed6b68728dc907cedcd0ab722ff3f420747f2606af364aea7a4ce8816324343c56702d8bfc60022fa688c25b9e85e1dcf1f3c095355a1ef3bed60a5c4e1221ad7"
-        },
-        {
-          "id": "2-192",
-          "status": "新着",
-          "district": "宇和町伊延西626番地",
-          "kind": "売買",
-          "price": "380万円",
-          "layout": "4ＤＫ",
-          "built": "昭和23年",
-          "land_area": "898.70㎡",
-          "bldg_area": "76.23㎡",
-          "notes": "補修:多少の補修必要 / 駐車場:有(5台) / ペット:ネット回線状況 / 農地:無 / ・車での敷地侵入の際に若干の急傾斜があります。",
-          "url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank/detail/def50200ac2b448f83e8ce2647a3b0bf763e39c94e8f17c253621b938300e99f3d97bd93fad96cddf00ceabccf1668d6dcac457f3e24023ab350ca6afa7aeab75ed976c52fa2efb5c3f34ec200083db594d63fe48ea0a727de73d230c9165df0c5405fbb74309707"
         }
       ],
       "list_url": "https://0cb21af5.viewer.kintoneapp.com/public/seiyo-akiya-bank",
@@ -1311,9 +1311,9 @@
         "good_cond": 1
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "内子町",
