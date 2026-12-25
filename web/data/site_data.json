@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 717,
+    "total_count": 722,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 643,
+    "sale_count": 648,
     "rent_count": 74,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,17 +11,17 @@
     "rent_min_yen": 10000,
     "rent_max_yen": 250000,
     "rent_median_yen": 33500,
-    "recent_7days_count": 17,
+    "recent_7days_count": 19,
     "recent_changes_7d": {
-      "new_count": 14,
+      "new_count": 16,
       "price_down_count": 3,
-      "closed_count": 17
+      "closed_count": 23
     },
-    "last_updated": "2026-12-25 05:17",
+    "last_updated": "2026-12-26 05:16",
     "region_counts": {
-      "東予": 384,
+      "東予": 385,
       "中予": 75,
-      "南予": 258
+      "南予": 262
     }
   },
   "municipalities": [
@@ -44,7 +44,7 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 1,
         "price_down_count": 2,
         "closed_count": 2
       },
@@ -116,8 +116,8 @@
     {
       "name": "上島町",
       "region": "東予",
-      "count": 166,
-      "sale_count": 147,
+      "count": 167,
+      "sale_count": 148,
       "rent_count": 19,
       "price_stats": {
         "min_man": 1.0,
@@ -127,12 +127,12 @@
       "tags": {
         "under_100": 56,
         "farm": 1,
-        "sea": 166,
+        "sea": 167,
         "parking": 0,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 3,
         "price_down_count": 1,
         "closed_count": 1
       },
@@ -158,6 +158,19 @@
       },
       "featured": [
         {
+          "id": "#244",
+          "status": "新着",
+          "district": "弓削島",
+          "kind": "売買",
+          "price": "要相談",
+          "layout": "7DK",
+          "built": "82年",
+          "land_area": "297.38㎡",
+          "bldg_area": "130.43㎡",
+          "notes": "木造瓦葺２階建",
+          "url": "https://kamijima-life.jp/residences/244/"
+        },
+        {
           "id": "#243",
           "status": "新着",
           "district": "生名島",
@@ -182,19 +195,6 @@
           "bldg_area": "",
           "notes": "宅地",
           "url": "https://kamijima-life.jp/residences/242/"
-        },
-        {
-          "id": "#193",
-          "status": "価格改定(3万/月→７００万円)",
-          "district": "生名島",
-          "kind": "売買",
-          "price": "７００万円",
-          "layout": "",
-          "built": "",
-          "land_area": "477.80㎡",
-          "bldg_area": "",
-          "notes": "宅地",
-          "url": "https://kamijima-life.jp/residences/193/"
         }
       ],
       "list_url": "https://kamijima-life.jp/residence/archive/",
@@ -220,7 +220,7 @@
         "good_cond": 9
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 0,
         "price_down_count": 0,
         "closed_count": 1
       },
@@ -825,7 +825,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 4
       },
       "subsidy": {
         "municipality": "砥部町",
@@ -1001,7 +1001,7 @@
       "recent_changes_7d": {
         "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "八幡浜市",
@@ -1071,8 +1071,8 @@
     {
       "name": "大洲市",
       "region": "南予",
-      "count": 32,
-      "sale_count": 30,
+      "count": 36,
+      "sale_count": 34,
       "rent_count": 2,
       "price_stats": {
         "min_man": 100.0,
@@ -1087,9 +1087,9 @@
         "good_cond": 8
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 6,
         "price_down_count": 0,
-        "closed_count": 4
+        "closed_count": 6
       },
       "subsidy": {
         "municipality": "大洲市",
@@ -1113,43 +1113,43 @@
       },
       "featured": [
         {
-          "id": "1-1-233",
+          "id": "1-1-234",
           "status": "新着",
-          "district": "大洲地域  中村",
+          "district": "大洲地域  新谷甲",
           "kind": "売買",
-          "price": "750万円",
+          "price": "500万円",
           "layout": "",
-          "built": "昭和57年築",
-          "land_area": "199.71",
-          "bldg_area": "1階 92.10",
-          "notes": "修繕が必要 / 有 2台分 / 無",
-          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-233.html"
+          "built": "昭和58年築",
+          "land_area": "117.68",
+          "bldg_area": "1階 47.79",
+          "notes": "修繕が必要 / 有 1台分 / 無",
+          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-234.html"
         },
         {
-          "id": "1-2-102",
+          "id": "1-2-105",
           "status": "新着",
-          "district": "大洲地域  若宮",
+          "district": "大洲地域  八多喜町",
           "kind": "売買",
-          "price": "1,621万6千円",
+          "price": "1,546万円",
           "layout": "",
           "built": "-",
-          "land_area": "268.06",
+          "land_area": "1,460.84",
           "bldg_area": "1階 -",
-          "notes": "解体が必要 / 無 / 無",
-          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-2-102.html"
+          "notes": "無 / 無",
+          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-2-105.html"
         },
         {
-          "id": "1-1-232",
+          "id": "1-2-104",
           "status": "新着",
-          "district": "大洲地域  平野町野田",
+          "district": "大洲地域  八多喜町",
           "kind": "売買",
-          "price": "530万円",
+          "price": "1,438万円",
           "layout": "",
-          "built": "昭和54年築",
-          "land_area": "132.00",
-          "bldg_area": "1階 56.31",
-          "notes": "修繕不要 / 有 1台分 / 無",
-          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-232.html"
+          "built": "-",
+          "land_area": "731.70",
+          "bldg_area": "1階 -",
+          "notes": "無 / 無",
+          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-2-104.html"
         }
       ],
       "list_url": "https://www.city.ozu.ehime.jp/akiyabank/search/search.php",
