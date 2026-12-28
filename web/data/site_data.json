@@ -1,36 +1,36 @@
 {
   "summary": {
-    "total_count": 722,
+    "total_count": 726,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 648,
-    "rent_count": 74,
+    "sale_count": 650,
+    "rent_count": 76,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
     "sale_median_man": 350.0,
-    "rent_min_yen": 10000,
+    "rent_min_yen": 8,
     "rent_max_yen": 250000,
-    "rent_median_yen": 33500,
-    "recent_7days_count": 17,
+    "rent_median_yen": 31000,
+    "recent_7days_count": 20,
     "recent_changes_7d": {
-      "new_count": 14,
+      "new_count": 17,
       "price_down_count": 3,
-      "closed_count": 18
+      "closed_count": 20
     },
-    "last_updated": "2026-12-28 05:16",
+    "last_updated": "2026-12-29 05:16",
     "region_counts": {
-      "東予": 385,
+      "東予": 387,
       "中予": 75,
-      "南予": 262
+      "南予": 264
     }
   },
   "municipalities": [
     {
       "name": "今治市",
       "region": "東予",
-      "count": 92,
+      "count": 94,
       "sale_count": 85,
-      "rent_count": 7,
+      "rent_count": 9,
       "price_stats": {
         "min_man": 10.0,
         "max_man": 8800.0,
@@ -39,12 +39,12 @@
       "tags": {
         "under_100": 15,
         "farm": 4,
-        "sea": 35,
-        "parking": 43,
+        "sea": 37,
+        "parking": 44,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 3,
         "price_down_count": 2,
         "closed_count": 2
       },
@@ -70,6 +70,32 @@
       },
       "featured": [
         {
+          "id": "上浦25-073",
+          "status": "新着",
+          "district": "大三島地区（大三島・上浦） 上浦町瀬戸",
+          "kind": "賃貸",
+          "price": "0.0008万円",
+          "layout": "7K",
+          "built": "",
+          "land_area": "452.9㎡",
+          "bldg_area": "154.95㎡",
+          "notes": "景観計画区域・土砂災害警戒区域 / 駐車場:近有 / 2台",
+          "url": "https://iju-imabari.jp/akiya-bank/%e4%b8%8a%e6%b5%a625-073/"
+        },
+        {
+          "id": "大三島26-005",
+          "status": "新着",
+          "district": "大三島地区（大三島・上浦） 大三島町浦戸",
+          "kind": "賃貸",
+          "price": "0.0008万円",
+          "layout": "5K",
+          "built": "",
+          "land_area": "229.21㎡",
+          "bldg_area": "123.91㎡",
+          "notes": "駐車場:有 / 2台",
+          "url": "https://iju-imabari.jp/akiya-bank/%e5%a4%a7%e4%b8%89%e5%b3%b626-005-2/"
+        },
+        {
           "id": "吉海26-041",
           "status": "新着",
           "district": "大島地区(吉海・宮窪） 吉海町泊",
@@ -81,32 +107,6 @@
           "bldg_area": "121.92㎡",
           "notes": "建物の1部が隣地にはみ出ています。床抜け、雨漏り箇所有ります。",
           "url": "https://iju-imabari.jp/akiya-bank/%e5%90%89%e6%b5%b726-041/"
-        },
-        {
-          "id": "今治26-050",
-          "status": "新着",
-          "district": "桜井・国分地区 国分",
-          "kind": "売買",
-          "price": "1380万円",
-          "layout": "3LDK",
-          "built": "2010年9月建築",
-          "land_area": "145.28㎡",
-          "bldg_area": "2㎡",
-          "notes": "安心の３台駐車可能なスペースがあり、前面道路も広く車通りも少ない為、 駐車に自信のない方はもちろんのこと、自信のある方もストレスなく駐車できるのは嬉しいポイント / 駐車場:有 / 3台",
-          "url": "https://iju-imabari.jp/akiya-bank/%e4%bb%8a%e6%b2%bb26-050/"
-        },
-        {
-          "id": "伯方26-017",
-          "status": "新着",
-          "district": "伯方地区 伯方町木浦",
-          "kind": "売買",
-          "price": "100万円",
-          "layout": "3LDK",
-          "built": "1982年1月建築",
-          "land_area": "163.46㎡",
-          "bldg_area": "89.54㎡",
-          "notes": "駐車場:無",
-          "url": "https://iju-imabari.jp/akiya-bank/%e4%bc%af%e6%96%b926-017/"
         }
       ],
       "list_url": "https://iju-imabari.jp/vacant-house/",
@@ -222,7 +222,7 @@
       "recent_changes_7d": {
         "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "西条市",
@@ -484,9 +484,9 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 0
       },
       "subsidy": {
         "municipality": "松山市",
@@ -1071,25 +1071,25 @@
     {
       "name": "大洲市",
       "region": "南予",
-      "count": 36,
-      "sale_count": 34,
+      "count": 38,
+      "sale_count": 36,
       "rent_count": 2,
       "price_stats": {
         "min_man": 100.0,
         "max_man": 3000.0,
-        "median_man": 515.0
+        "median_man": 565.0
       },
       "tags": {
         "under_100": 1,
         "farm": 3,
         "sea": 0,
         "parking": 0,
-        "good_cond": 8
+        "good_cond": 9
       },
       "recent_changes_7d": {
-        "new_count": 6,
+        "new_count": 8,
         "price_down_count": 0,
-        "closed_count": 6
+        "closed_count": 8
       },
       "subsidy": {
         "municipality": "大洲市",
@@ -1113,6 +1113,32 @@
       },
       "featured": [
         {
+          "id": "1-1-235",
+          "status": "新着",
+          "district": "大洲地域  市木",
+          "kind": "売買",
+          "price": "700万円",
+          "layout": "",
+          "built": "昭和61年築",
+          "land_area": "199.84",
+          "bldg_area": "1階 58.14",
+          "notes": "修繕不要 / 有 1台分 / 無",
+          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-235.html"
+        },
+        {
+          "id": "1-1-236",
+          "status": "新着",
+          "district": "大洲地域  柚木",
+          "kind": "売買",
+          "price": "1,500万円",
+          "layout": "",
+          "built": "昭和60年築",
+          "land_area": "595.24",
+          "bldg_area": "1階 112.47",
+          "notes": "多少修繕が必要 / 有 3台分 / 無",
+          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-236.html"
+        },
+        {
           "id": "1-1-234",
           "status": "新着",
           "district": "大洲地域  新谷甲",
@@ -1124,32 +1150,6 @@
           "bldg_area": "1階 47.79",
           "notes": "修繕が必要 / 有 1台分 / 無",
           "url": "https://www.city.ozu.ehime.jp/akiyabank/1-1-234.html"
-        },
-        {
-          "id": "1-2-105",
-          "status": "新着",
-          "district": "大洲地域  八多喜町",
-          "kind": "売買",
-          "price": "1,546万円",
-          "layout": "",
-          "built": "-",
-          "land_area": "1,460.84",
-          "bldg_area": "1階 -",
-          "notes": "無 / 無",
-          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-2-105.html"
-        },
-        {
-          "id": "1-2-104",
-          "status": "新着",
-          "district": "大洲地域  八多喜町",
-          "kind": "売買",
-          "price": "1,438万円",
-          "layout": "",
-          "built": "-",
-          "land_area": "731.70",
-          "bldg_area": "1階 -",
-          "notes": "無 / 無",
-          "url": "https://www.city.ozu.ehime.jp/akiyabank/1-2-104.html"
         }
       ],
       "list_url": "https://www.city.ozu.ehime.jp/akiyabank/search/search.php",
