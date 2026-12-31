@@ -11,13 +11,13 @@
     "rent_min_yen": 8,
     "rent_max_yen": 250000,
     "rent_median_yen": 31000,
-    "recent_7days_count": 12,
+    "recent_7days_count": 11,
     "recent_changes_7d": {
-      "new_count": 12,
+      "new_count": 11,
       "price_down_count": 0,
-      "closed_count": 14
+      "closed_count": 11
     },
-    "last_updated": "2026-12-31 05:18",
+    "last_updated": "2027-01-01 05:18",
     "region_counts": {
       "東予": 387,
       "中予": 75,
@@ -1089,7 +1089,7 @@
       "recent_changes_7d": {
         "new_count": 6,
         "price_down_count": 0,
-        "closed_count": 6
+        "closed_count": 4
       },
       "subsidy": {
         "municipality": "大洲市",
@@ -1175,9 +1175,9 @@
         "good_cond": 11
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 2
+        "closed_count": 1
       },
       "subsidy": {
         "municipality": "西予市",
