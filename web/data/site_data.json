@@ -1,9 +1,9 @@
 {
   "summary": {
-    "total_count": 726,
+    "total_count": 727,
     "municipality_total": 20,
     "covered_municipalities": 19,
-    "sale_count": 650,
+    "sale_count": 651,
     "rent_count": 76,
     "sale_min_man": 1.0,
     "sale_max_man": 8800.0,
@@ -11,16 +11,16 @@
     "rent_min_yen": 8,
     "rent_max_yen": 250000,
     "rent_median_yen": 31000,
-    "recent_7days_count": 11,
+    "recent_7days_count": 10,
     "recent_changes_7d": {
-      "new_count": 11,
+      "new_count": 10,
       "price_down_count": 0,
       "closed_count": 11
     },
-    "last_updated": "2027-01-01 05:18",
+    "last_updated": "2027-01-02 05:17",
     "region_counts": {
       "東予": 387,
-      "中予": 75,
+      "中予": 76,
       "南予": 264
     }
   },
@@ -46,7 +46,7 @@
       "recent_changes_7d": {
         "new_count": 2,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 0
       },
       "subsidy": {
         "municipality": "今治市",
@@ -132,7 +132,7 @@
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 2,
+        "new_count": 1,
         "price_down_count": 0,
         "closed_count": 0
       },
@@ -468,8 +468,8 @@
     {
       "name": "松山市",
       "region": "中予",
-      "count": 34,
-      "sale_count": 14,
+      "count": 35,
+      "sale_count": 15,
       "rent_count": 20,
       "price_stats": {
         "min_man": 20.0,
@@ -479,14 +479,14 @@
       "tags": {
         "under_100": 1,
         "farm": 0,
-        "sea": 8,
+        "sea": 9,
         "parking": 6,
         "good_cond": 0
       },
       "recent_changes_7d": {
-        "new_count": 0,
+        "new_count": 1,
         "price_down_count": 0,
-        "closed_count": 0
+        "closed_count": 2
       },
       "subsidy": {
         "municipality": "松山市",
@@ -509,6 +509,19 @@
         "official_url": "https://www.city.matsuyama.ehime.jp/"
       },
       "featured": [
+        {
+          "id": "naka_ooura_sale_0206",
+          "status": "新着",
+          "district": "中島・中島大浦",
+          "kind": "売買",
+          "price": "3,500,000 円",
+          "layout": "8DK以上",
+          "built": "1956年（築71年）",
+          "land_area": "",
+          "bldg_area": "",
+          "notes": "和室×7洋室×1, LDK, 店舗、工房",
+          "url": "https://ritou-akiya.com/house/naka_ooura_sale_0206"
+        },
         {
           "id": "mitsu_250",
           "status": "新着",
@@ -534,19 +547,6 @@
           "bldg_area": "",
           "notes": "和室×3, DK, 倉庫",
           "url": "https://ritou-akiya.com/house/naka_ooura_sale_0209"
-        },
-        {
-          "id": "naka_obama_0203",
-          "status": "新着",
-          "district": "中島・小浜",
-          "kind": "売買",
-          "price": "2,000,000 円",
-          "layout": "5DK・5LDK",
-          "built": "1975年（築51年）",
-          "land_area": "",
-          "bldg_area": "",
-          "notes": "和室×4,洋室×1, DK, 半屋外の物置スペース",
-          "url": "https://ritou-akiya.com/house/naka_obama_0203"
         }
       ],
       "list_url": "https://ritou-akiya.com/house",
@@ -1175,9 +1175,9 @@
         "good_cond": 11
       },
       "recent_changes_7d": {
-        "new_count": 1,
+        "new_count": 0,
         "price_down_count": 0,
-        "closed_count": 1
+        "closed_count": 0
       },
       "subsidy": {
         "municipality": "西予市",
